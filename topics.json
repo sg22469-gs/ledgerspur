@@ -1634,7 +1634,7 @@
     "target_keyword": "how to buy treasury bills treasurydirect vs fidelity",
     "intent": "commercial",
     "affiliate_focus": "TreasuryDirect, Fidelity, Schwab",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 96,
     "mock_verdict": "APPROVED",
@@ -1644,7 +1644,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-11-28T12:51:25.094065"
+    "eligible_at": "2026-11-28T12:51:25.094065",
+    "published_at": "2026-11-28T20:53:03.410229",
+    "url": "https://ledgerspur.com/posts/treasurydirect-vs-brokerage-the-easiest-way-to-buy-4-week-us-treasury-bills-in-2026.html",
+    "slug": "treasurydirect-vs-brokerage-the-easiest-way-to-buy-4-week-us-treasury-bills-in-2026",
+    "meta_description": "Compare TreasuryDirect vs brokerage to find the easiest way to buy 4-week US Treasury bills in 2026. Learn which platform best meets your needs today.",
+    "title": "TreasuryDirect vs Brokerage: The Easiest Way to Buy 4-Week US Treasury Bills in 2026"
   },
   {
     "id": 63,
@@ -2481,5 +2486,29 @@
     },
     "mocked_at": "2026-11-28T04:39:01.428541",
     "eligible_at": "2026-11-30T04:39:01.428541"
+  },
+  {
+    "id": 96,
+    "topic": "Best 0% APR Balance Transfer Credit Cards of 2026: Stop Paying Interest for Up to 21 Months",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best 0 apr balance transfer cards 2026",
+    "intent": "Transactional / Commercial Intent",
+    "affiliate_focus": "0% APR balance transfer credit card affiliate offers (Citi Simplicity, Wells Fargo Reflect, BankAmericard)",
+    "status": "pending",
+    "projected_rpm": "$75.00 - $110.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-11-28T20:53:03.413275"
+    },
+    "mocked_at": "2026-11-28T20:53:03.413275",
+    "eligible_at": "2026-11-30T20:53:03.413275"
   }
 ]
