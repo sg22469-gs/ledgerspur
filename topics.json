@@ -1664,7 +1664,7 @@
     "target_keyword": "chase sapphire preferred vs capital one venture",
     "intent": "commercial",
     "affiliate_focus": "Chase Sapphire Preferred, Capital One Venture",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 97,
     "mock_verdict": "APPROVED",
@@ -1674,7 +1674,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-11-29T00:51:25.094065"
+    "eligible_at": "2026-11-29T00:51:25.094065",
+    "published_at": "2026-11-29T03:35:44.347814",
+    "url": "https://ledgerspur.com/posts/chase-sapphire-preferred-vs-capital-one-venture-rewards-the-annual-fee-showdown.html",
+    "slug": "chase-sapphire-preferred-vs-capital-one-venture-rewards-the-annual-fee-showdown",
+    "meta_description": "Chase Sapphire Preferred vs Capital One Venture Rewards: Compare $95 annual fees, travel perks, and rewards to see which card wins your wallet.",
+    "title": "Chase Sapphire Preferred vs Capital One Venture Rewards: The  Annual Fee Showdown"
   },
   {
     "id": 64,
@@ -2510,5 +2515,29 @@
     },
     "mocked_at": "2026-11-28T20:53:03.413275",
     "eligible_at": "2026-11-30T20:53:03.413275"
+  },
+  {
+    "id": 97,
+    "topic": "Physician Mortgage Loans in 2026: Buy a Home with 0% Down and No PMI",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "physician mortgage loans 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "Doctor loan specialized mortgage lenders, high-income refinancing platforms, medical professional loan brokers",
+    "status": "pending",
+    "projected_rpm": "$65 - $95",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-11-29T03:35:44.352596"
+    },
+    "mocked_at": "2026-11-29T03:35:44.352596",
+    "eligible_at": "2026-12-01T03:35:44.352596"
   }
 ]
