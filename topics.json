@@ -1694,7 +1694,7 @@
     "target_keyword": "best credit cards for 750 credit score",
     "intent": "commercial",
     "affiliate_focus": "Amex Gold, Capital One Venture X, Chase Sapphire",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 91,
     "mock_verdict": "APPROVED",
@@ -1704,7 +1704,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-11-29T12:51:25.094065"
+    "eligible_at": "2026-11-29T12:51:25.094065",
+    "published_at": "2026-11-29T21:15:12.612974",
+    "url": "https://ledgerspur.com/posts/best-credit-cards-for-750-fico-scores-elite-travel-perks-and-premium-cash-back.html",
+    "slug": "best-credit-cards-for-750-fico-scores-elite-travel-perks-and-premium-cash-back",
+    "meta_description": "Have a 750+ FICO score? Compare the best credit cards featuring elite travel perks, premium cash back, and luxury benefits. Find your top US card now.",
+    "title": "Best Credit Cards for 750+ FICO Scores: Elite Travel Perks and Premium Cash Back"
   },
   {
     "id": 65,
@@ -2539,5 +2544,29 @@
     },
     "mocked_at": "2026-11-29T03:35:44.352596",
     "eligible_at": "2026-12-01T03:35:44.352596"
+  },
+  {
+    "id": 98,
+    "topic": "Best Personal Loans for Debt Consolidation (2026): Top 5 Lenders with No Origination Fees",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best personal loans for debt consolidation no origination fee",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Personal Loan Lenders & Aggregators (SoFi, LightStream, Marcus, Discover)",
+    "status": "pending",
+    "projected_rpm": "$85 - $130",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-11-29T21:15:12.616952"
+    },
+    "mocked_at": "2026-11-29T21:15:12.616952",
+    "eligible_at": "2026-12-01T21:15:12.616952"
   }
 ]
