@@ -1754,7 +1754,7 @@
     "target_keyword": "best 2 percent flat cash back credit cards",
     "intent": "commercial",
     "affiliate_focus": "Citi Double Cash, Wells Fargo Active Cash, Fidelity Visa",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 93,
     "mock_verdict": "APPROVED",
@@ -1764,7 +1764,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-11-30T12:51:25.094065"
+    "eligible_at": "2026-11-30T12:51:25.094065",
+    "published_at": "2026-12-01T03:43:44.276563",
+    "url": "https://ledgerspur.com/posts/best-2-flat-cash-back-credit-cards-maximize-every-purchase-with-zero-category-tracking.html",
+    "slug": "best-2-flat-cash-back-credit-cards-maximize-every-purchase-with-zero-category-tracking",
+    "meta_description": "Compare top 2% flat cash back credit cards to maximize every purchase. Earn effortless rewards on all your spending with zero category tracking required.",
+    "title": "Best 2% Flat Cash Back Credit Cards: Maximize Every Purchase with Zero Category Tracking"
   },
   {
     "id": 67,
@@ -2597,5 +2602,29 @@
     },
     "mocked_at": "2026-11-30T04:02:56.600162",
     "eligible_at": "2026-12-02T04:02:56.600162"
+  },
+  {
+    "id": 100,
+    "topic": "capital one venture x vs chase sapphire reserve: ultimate premium travel card showdown (2026 review)",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "capital one venture x vs chase sapphire reserve",
+    "intent": "Commercial",
+    "affiliate_focus": "Premium Travel Credit Card Affiliate Commissions",
+    "status": "pending",
+    "projected_rpm": "$75.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-01T03:43:44.279888"
+    },
+    "mocked_at": "2026-12-01T03:43:44.279888",
+    "eligible_at": "2026-12-03T03:43:44.279888"
   }
 ]
