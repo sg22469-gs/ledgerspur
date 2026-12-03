@@ -15,6 +15,7 @@ class Config:
     DESCRIPTION = "Unbiased US personal finance guides, high-yield savings reviews, credit card rewards, and wealth-building strategies."
     LOCALE = "en-US"
     NICHE = "US Personal Finance, Credit Cards, High-Yield Banking & Wealth Strategy"
+    GA_MEASUREMENT_ID = os.getenv("GA_MEASUREMENT_ID", "G-PE4Z3PJMYV")
 
     # 2. Gemini AI Engine
     GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")

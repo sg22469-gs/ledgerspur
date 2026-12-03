@@ -288,6 +288,20 @@ class SiteBuilder:
             fn = "og-default.png"
         return fn, f"{self.site_url}/assets/images/{fn}"
 
+    def _get_ga4_snippet(self) -> str:
+        """Returns the Google Analytics 4 (gtag.js) snippet if GA_MEASUREMENT_ID is configured."""
+        ga_id = (getattr(Config, "GA_MEASUREMENT_ID", "") or "").strip()
+        if not ga_id:
+            return ""
+        return f"""  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={ga_id}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{ga_id}');
+  </script>"""
+
     def generate_schema_markup(self, article: dict, raw_html: str = "") -> str:
         """
         Generates production-grade, Google-validated Triple JSON-LD Schema:
@@ -408,6 +422,7 @@ class SiteBuilder:
 
         post_files = list(self.posts_dir.glob("*.html"))
         updated_count = 0
+        ga4_snippet = self._get_ga4_snippet()
 
         for pf in post_files:
             slug = pf.stem
@@ -436,6 +451,8 @@ class SiteBuilder:
                 head_part, body_part = cleaned_html.split("</head>", 1)
                 head_part = re.sub(r'<!-- Triple Google Rich Snippets.*?-->\s*', '', head_part, flags=re.DOTALL)
                 head_part = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head_part, flags=re.DOTALL)
+                head_part = re.sub(r'<!-- Google tag \(gtag\.js\) -->.*?gtag\(\s*[\'"]config[\'"].*?</script>\s*', '', head_part, flags=re.DOTALL)
+                head_part = re.sub(r'<script[^>]*googletagmanager\.com/gtag/js[^>]*></script>\s*', '', head_part, flags=re.DOTALL)
 
                 # Ensure max-image-preview:large
                 if "max-image-preview" not in head_part:
@@ -470,6 +487,17 @@ class SiteBuilder:
                 else:
                     head_part += f"\n{og_block}"
 
+                if ga4_snippet:
+                    if '<meta name="viewport"' in head_part:
+                        head_part = re.sub(
+                            r'(<meta name="viewport"[^>]*>)',
+                            rf'\1\n{ga4_snippet}',
+                            head_part,
+                            count=1
+                        )
+                    else:
+                        head_part = head_part.replace("<head>", f"<head>\n{ga4_snippet}", 1)
+
                 new_html = head_part.rstrip() + "\n" + schema_tag + "\n</head>" + body_part
                 pf.write_text(new_html, encoding="utf-8")
                 updated_count += 1
@@ -488,13 +516,15 @@ class SiteBuilder:
         schema_json_ld = self.generate_schema_markup(article, raw_html=article.get('html_content', ''))
         cat = article.get('category', 'Finance')
         og_fn, og_url = self._get_og_image_info(cat)
+        ga4_snippet = self._get_ga4_snippet()
+        ga4_block = f"{ga4_snippet}\n" if ga4_snippet else ""
 
         html_content = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{article['title']} - LedgerSpur</title>
+{ga4_block}  <title>{article['title']} - LedgerSpur</title>
   <meta name="description" content="{article['meta_description']}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{self.site_url}/posts/{slug}.html">
@@ -758,6 +788,8 @@ class SiteBuilder:
         header = self._get_header_html(relative_root="")
         sidebar = self._get_sidebar_html(relative_root="")
         footer = self._get_footer_html(relative_root="")
+        ga4_snippet = self._get_ga4_snippet()
+        ga4_block = f"{ga4_snippet}\n" if ga4_snippet else ""
 
         total_posts = len(articles)
         total_pages = max(1, math.ceil(total_posts / self.POSTS_PER_PAGE))
@@ -826,7 +858,7 @@ class SiteBuilder:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{page_title}</title>
+{ga4_block}  <title>{page_title}</title>
   <meta name="description" content="{Config.DESCRIPTION}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{canonical_url}">
@@ -885,6 +917,8 @@ class SiteBuilder:
         header = self._get_header_html(relative_root="../")
         sidebar = self._get_sidebar_html(relative_root="../")
         footer = self._get_footer_html(relative_root="../")
+        ga4_snippet = self._get_ga4_snippet()
+        ga4_block = f"{ga4_snippet}\n" if ga4_snippet else ""
 
         legal_mapping = [
             ("about-us.html", "about.html", "About LedgerSpur - Mission & Editorial Standards"),
@@ -905,7 +939,7 @@ class SiteBuilder:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{page_title}</title>
+{ga4_block}  <title>{page_title}</title>
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{self.site_url}/pages/{dest_name}">
   <meta property="og:site_name" content="LedgerSpur">
@@ -950,6 +984,8 @@ class SiteBuilder:
         header = self._get_header_html(relative_root="../")
         sidebar = self._get_sidebar_html(relative_root="../")
         footer = self._get_footer_html(relative_root="../")
+        ga4_snippet = self._get_ga4_snippet()
+        ga4_block = f"{ga4_snippet}\n" if ga4_snippet else ""
 
         # Clean up existing *-page-*.html files in categories dir
         for p_file in self.categories_dir.glob("*-page-*.html"):
@@ -998,7 +1034,7 @@ class SiteBuilder:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{page_title}</title>
+{ga4_block}  <title>{page_title}</title>
   <meta name="description" content="Expert-curated {cat} comparisons, benchmarks, and actionable financial strategies for Americans.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{canonical_url}">

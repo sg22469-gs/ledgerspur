@@ -70,6 +70,7 @@ jobs:
           GEMINI_MODEL: gemini-3.6-flash
           SITE_NAME: LedgerSpur
           SITE_URL: https://ledgerspur.com
+          GA_MEASUREMENT_ID: G-PE4Z3PJMYV
           EVENT_CRON: ${{ github.event.schedule }}
           INPUT_SEGMENT: ${{ github.event.inputs.segment }}
           SOCIAL_WEBHOOK_URL: ${{ secrets.SOCIAL_WEBHOOK_URL }}
