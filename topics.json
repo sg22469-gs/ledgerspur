@@ -1814,7 +1814,7 @@
     "target_keyword": "how to get credit card retention offer annual fee",
     "intent": "commercial",
     "affiliate_focus": "Amex Platinum, Chase Sapphire Reserve",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 95,
     "mock_verdict": "APPROVED",
@@ -1824,7 +1824,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-01T12:51:25.094065"
+    "eligible_at": "2026-12-01T12:51:25.094065",
+    "published_at": "2026-12-03T15:44:57.154414",
+    "url": "https://ledgerspur.com/posts/credit-card-retention-offers-how-to-get-your-annual-fee-waived-or-offset-with-one-phone-call.html",
+    "slug": "credit-card-retention-offers-how-to-get-your-annual-fee-waived-or-offset-with-one-phone-call",
+    "meta_description": "Want to avoid credit card annual fees? Learn how to negotiate retention offers with a quick phone call and get your fee waived or offset today.",
+    "title": "Credit Card Retention Offers: How to Get Your Annual Fee Waived or Offset with One Phone Call"
   },
   {
     "id": 69,
@@ -2655,5 +2660,29 @@
     },
     "mocked_at": "2026-12-02T11:46:26.601510",
     "eligible_at": "2026-12-04T11:46:26.601510"
+  },
+  {
+    "id": 102,
+    "topic": "How to Consolidate $25,000 in Credit Card Debt with a Single Low-APR Loan (2026 Guide)",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "how to consolidate $25,000 in credit card debt wit",
+    "intent": "commercial",
+    "affiliate_focus": "Upstart, Upgrade, Best Egg",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-03T15:44:57.159415"
+    },
+    "mocked_at": "2026-12-03T15:44:57.159415",
+    "eligible_at": "2026-12-05T15:44:57.159415"
   }
 ]
