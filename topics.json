@@ -1844,7 +1844,7 @@
     "target_keyword": "consolidate 25k credit card debt low apr loan",
     "intent": "commercial",
     "affiliate_focus": "SoFi Personal Loans, Upgrade, Upstart",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": " - /1000 views",
     "mock_score": 96,
     "mock_verdict": "APPROVED",
@@ -1854,7 +1854,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-02T00:51:25.094065"
+    "eligible_at": "2026-12-02T00:51:25.094065",
+    "published_at": "2026-12-04T11:29:54.706629",
+    "url": "https://ledgerspur.com/posts/how-to-consolidate-000-in-credit-card-debt-with-a-single-low-apr-personal-loan.html",
+    "slug": "how-to-consolidate-000-in-credit-card-debt-with-a-single-low-apr-personal-loan",
+    "meta_description": "Lower interest rates and reduce your monthly payments today. Learn how to consolidate $10,000 in credit card debt with a single low-APR personal loan.",
+    "title": "How to Consolidate ,000 in Credit Card Debt with a Single Low-APR Personal Loan"
   },
   {
     "id": 70,
@@ -2684,5 +2689,29 @@
     },
     "mocked_at": "2026-12-03T15:44:57.159415",
     "eligible_at": "2026-12-05T15:44:57.159415"
+  },
+  {
+    "id": 103,
+    "topic": "Best Auto Loan Refinance Lenders of 2026: Slash Your Monthly Payment and Interest Rate",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best auto loan refinance lenders 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Auto Refinance Platforms & Direct Lenders (e.g., Caribou, AutoPay, RefiJet, RateGenius)",
+    "status": "pending",
+    "projected_rpm": "$78 - $115",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-04T11:29:54.710845"
+    },
+    "mocked_at": "2026-12-04T11:29:54.710845",
+    "eligible_at": "2026-12-06T11:29:54.710845"
   }
 ]
