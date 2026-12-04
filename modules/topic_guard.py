@@ -126,7 +126,16 @@ class TopicGuard:
         If all topics are fresh, picks the top-scoring approved pending topic.
         """
         topics = self.load_topics()
-        pending = [t for t in topics if t.get("status") == "pending"]
+        published_titles = {
+            t.get("topic", "").strip().lower()
+            for t in topics
+            if t.get("status") == "published" and t.get("topic")
+        }
+        pending = [
+            t for t in topics
+            if t.get("status") == "pending"
+            and t.get("topic", "").strip().lower() not in published_titles
+        ]
         if not pending:
             return None
 
@@ -228,11 +237,15 @@ class TopicGuard:
                     parsed = json.loads(resp.text)
                     for item in parsed:
                         t_title = item.get("topic", "").strip()
-                        if t_title and t_title.lower() not in existing_titles:
-                            results.append(item)
-                            existing_titles.add(t_title.lower())
-                            if len(results) >= count:
-                                return results
+                        # Guard against stripped currency tokens like ",000" or double spaces
+                        if not t_title or t_title.lower() in existing_titles:
+                            continue
+                        if ",000" in t_title and not any(c.isdigit() for c in t_title.split(",000")[0][-2:]):
+                            continue
+                        results.append(item)
+                        existing_titles.add(t_title.lower())
+                        if len(results) >= count:
+                            return results
             except Exception as e:
                 print(f"[!] Warning: Gemini topic replenishment fallback: {e}")
 

@@ -35,7 +35,7 @@ class StateManager:
                 break
 
         with open(self.topics_file, "w", encoding="utf-8") as f:
-            json.dump(topics, f, indent=2)
+            json.dump(topics, f, indent=2, ensure_ascii=False)
 
         # Log in history
         history = []
@@ -46,12 +46,36 @@ class StateManager:
             except Exception:
                 history = []
         
+        if not target and article_data:
+            # Support trending or standalone posts not stored in topics.json
+            slug = article_data.get("slug", "")
+            target = {
+                "id": topic_id,
+                "topic": article_data.get("title", ""),
+                "category": article_data.get("category", "Banking"),
+                "tags": article_data.get("tags", ["Finance", "Trending"]),
+                "target_keyword": slug.replace("-", " "),
+                "intent": "trending",
+                "affiliate_focus": "Top US Providers",
+                "status": "published",
+                "published_at": datetime.now().isoformat(),
+                "url": post_url,
+                "slug": slug,
+                "meta_description": article_data.get("meta_description", ""),
+                "title": article_data.get("title", ""),
+                "is_trending": True
+            }
+
         if target:
-            # Avoid duplicate in history
-            history = [h for h in history if h.get("id") != topic_id]
+            target_slug = target.get("slug")
+            # Avoid duplicate in history by ID or slug
+            history = [
+                h for h in history
+                if h.get("id") != topic_id and (not target_slug or h.get("slug") != target_slug)
+            ]
             history.append(target)
             with open(self.history_file, "w", encoding="utf-8") as f:
-                json.dump(history, f, indent=2)
+                json.dump(history, f, indent=2, ensure_ascii=False)
 
         # Autonomously maintain permanent 30-topic buffer
         try:
@@ -69,6 +93,8 @@ class StateManager:
             except Exception:
                 history = []
         max_id = max([h.get("id", 0) for h in history]) if history else 0
+        slug = article_data.get("slug")
+        history = [h for h in history if not slug or h.get("slug") != slug]
         entry = {
             "id": max_id + 1,
             "topic": article_data.get("title"),

@@ -157,6 +157,11 @@ IMPORTANT: Output ONLY the HTML content. Do NOT wrap inside markdown backticks (
             if content.endswith("```"):
                 content = content[:-3]
             content = content.strip()
+            # Prevent duplicate <h1> inside body (SiteBuilder renders the canonical <h1>)
+            content = re.sub(r'<h1\b[^>]*>.*?</h1>\s*', '', content, count=1, flags=re.DOTALL | re.IGNORECASE)
+            # Prevent duplicate JSON-LD inside body (SiteBuilder injects Triple Schema in <head>)
+            content = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', content, flags=re.DOTALL | re.IGNORECASE)
+            content = content.strip()
 
         # Generate a clean meta description
         meta_description = f"Complete review and guide on {topic} for US consumers by LedgerSpur Editorial."
