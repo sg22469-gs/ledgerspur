@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -1729,7 +1729,7 @@
     "target_keyword": "heloc vs home equity loan keep low mortgage rate",
     "intent": "commercial",
     "affiliate_focus": "Figure, LendingTree, Rocket Mortgage",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 97,
     "mock_verdict": "APPROVED",
@@ -1739,7 +1739,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-02T12:51:25.094065"
+    "eligible_at": "2026-12-02T12:51:25.094065",
+    "published_at": "2026-12-04T21:26:15.996216",
+    "url": "https://ledgerspur.com/posts/home-equity-loan-vs-heloc-how-to-tap-equity-without-sacrificing-a-3-mortgage-rate.html",
+    "slug": "home-equity-loan-vs-heloc-how-to-tap-equity-without-sacrificing-a-3-mortgage-rate",
+    "meta_description": "Compare Home Equity Loans vs HELOCs to access cash from your home while keeping your low 3% mortgage rate intact. Discover the best borrowing options.",
+    "title": "Home Equity Loan vs HELOC: How to Tap Equity Without Sacrificing a 3% Mortgage Rate"
   },
   {
     "id": 71,
@@ -2568,5 +2573,29 @@
     },
     "mocked_at": "2026-12-04T11:29:54.710845",
     "eligible_at": "2026-12-06T11:29:54.710845"
+  },
+  {
+    "id": 104,
+    "topic": "Best Auto Loan Refinancing Companies of 2026: How to Lower Your Car Payment After Rate Cuts",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best auto loan refinancing companies 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Auto Refinance Lenders & Aggregators (e.g., RateGenius, AutoPay, LightStream, Gravity Lending)",
+    "status": "pending",
+    "projected_rpm": "$70 - $115",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-04T21:26:16.002014"
+    },
+    "mocked_at": "2026-12-04T21:26:16.002014",
+    "eligible_at": "2026-12-06T21:26:16.002014"
   }
 ]
