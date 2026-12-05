@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -1759,7 +1759,7 @@
     "target_keyword": "va loan vs conventional mortgage zero down",
     "intent": "commercial",
     "affiliate_focus": "Veterans United, Navy Federal, Rocket Mortgage",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 91,
     "mock_verdict": "APPROVED",
@@ -1769,7 +1769,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-03T00:51:25.094065"
+    "eligible_at": "2026-12-03T00:51:25.094065",
+    "published_at": "2026-12-05T04:10:16.442672",
+    "url": "https://ledgerspur.com/posts/va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families.html",
+    "slug": "va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families",
+    "meta_description": "Compare VA loans vs conventional mortgages for military families. Learn how zero down payment benefits and low rates maximize your homebuying savings.",
+    "title": "VA Loan vs Conventional Mortgage: Zero Down Payment Benefits for Military Families"
   },
   {
     "id": 72,
@@ -2597,5 +2602,29 @@
     },
     "mocked_at": "2026-12-04T21:26:16.002014",
     "eligible_at": "2026-12-06T21:26:16.002014"
+  },
+  {
+    "id": 105,
+    "topic": "Best Home Equity Line of Credit (HELOC) Lenders of 2026: Top 5 Options with Fixed-Rate Locks",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best heloc lenders 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "HELOC Lenders & Home Equity Loan Aggregators",
+    "status": "pending",
+    "projected_rpm": "$78.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-05T04:10:16.448250"
+    },
+    "mocked_at": "2026-12-05T04:10:16.448250",
+    "eligible_at": "2026-12-07T04:10:16.448250"
   }
 ]

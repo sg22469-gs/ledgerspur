@@ -1945,5 +1945,35 @@
     "meta_description": "Discover the 2026 IRS tax bracket and contribution limit changes. Learn how these new updates impact your retirement savings and overall tax strategy.",
     "title": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
     "is_trending": true
+  },
+  {
+    "id": 71,
+    "topic": "VA Loan vs Conventional Mortgage: Zero Down Payment Benefits for Military Families",
+    "category": "Loans",
+    "tags": [
+      "Loans",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "va loan vs conventional mortgage zero down",
+    "intent": "commercial",
+    "affiliate_focus": "Veterans United, Navy Federal, Rocket Mortgage",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 91,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-03T00:51:25.094065",
+    "published_at": "2026-12-05T04:10:16.442672",
+    "url": "https://ledgerspur.com/posts/va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families.html",
+    "slug": "va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families",
+    "meta_description": "Compare VA loans vs conventional mortgages for military families. Learn how zero down payment benefits and low rates maximize your homebuying savings.",
+    "title": "VA Loan vs Conventional Mortgage: Zero Down Payment Benefits for Military Families"
   }
 ]
