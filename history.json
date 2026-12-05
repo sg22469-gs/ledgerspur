@@ -1866,26 +1866,6 @@
     "is_trending": true
   },
   {
-    "id": 94,
-    "topic": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
-    "category": "Investing",
-    "tags": [
-      "Investing",
-      "Trending",
-      "Market Alert"
-    ],
-    "target_keyword": "irs tax bracket contribution changes the 2026 limits you must know this week",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-04T01:27:23.601108",
-    "url": "https://ledgerspur.com/posts/irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week.html",
-    "slug": "irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week",
-    "meta_description": "Stay ahead with the 2026 IRS tax bracket updates and new contribution limits. Discover how 401(k), IRA, and income changes impact your finances today!",
-    "title": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
-    "is_trending": true
-  },
-  {
     "id": 69,
     "topic": "How to Consolidate $25,000 in Credit Card Debt with a Single Low-APR Personal Loan",
     "category": "Loans",
@@ -1944,5 +1924,26 @@
     "slug": "home-equity-loan-vs-heloc-how-to-tap-equity-without-sacrificing-a-3-mortgage-rate",
     "meta_description": "Compare Home Equity Loans vs HELOCs to access cash from your home while keeping your low 3% mortgage rate intact. Discover the best borrowing options.",
     "title": "Home Equity Loan vs HELOC: How to Tap Equity Without Sacrificing a 3% Mortgage Rate"
+  },
+  {
+    "id": 999339,
+    "topic": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
+    "category": "Investing",
+    "tags": [
+      "IRS Limits",
+      "401k",
+      "Roth IRA",
+      "Tax Planning"
+    ],
+    "target_keyword": "irs tax bracket contribution changes the 2026 limits you must know this week",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-05T00:28:28.841205",
+    "url": "https://ledgerspur.com/posts/irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week.html",
+    "slug": "irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week",
+    "meta_description": "Discover the 2026 IRS tax bracket and contribution limit changes. Learn how these new updates impact your retirement savings and overall tax strategy.",
+    "title": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
+    "is_trending": true
   }
 ]
