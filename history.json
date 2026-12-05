@@ -1975,5 +1975,35 @@
     "slug": "va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families",
     "meta_description": "Compare VA loans vs conventional mortgages for military families. Learn how zero down payment benefits and low rates maximize your homebuying savings.",
     "title": "VA Loan vs Conventional Mortgage: Zero Down Payment Benefits for Military Families"
+  },
+  {
+    "id": 72,
+    "topic": "How to Lower Your Private Mortgage Insurance (PMI) and Cancel It Early: 80% LTV Guide",
+    "category": "Loans",
+    "tags": [
+      "Loans",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "how to cancel pmi private mortgage insurance early",
+    "intent": "commercial",
+    "affiliate_focus": "Rocket Mortgage, Better Mortgage, LendingTree",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 92,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-03T12:51:25.094065",
+    "published_at": "2026-12-05T21:13:36.807451",
+    "url": "https://ledgerspur.com/posts/how-to-lower-your-private-mortgage-insurance-pmi-and-cancel-it-early-80-ltv-guide.html",
+    "slug": "how-to-lower-your-private-mortgage-insurance-pmi-and-cancel-it-early-80-ltv-guide",
+    "meta_description": "Learn how to lower private mortgage insurance and cancel it early. Follow our 80% LTV guide to remove PMI fast and cut your monthly mortgage payments.",
+    "title": "How to Lower Your Private Mortgage Insurance (PMI) and Cancel It Early: 80% LTV Guide"
   }
 ]

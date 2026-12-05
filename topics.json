@@ -1789,7 +1789,7 @@
     "target_keyword": "how to cancel pmi private mortgage insurance early",
     "intent": "commercial",
     "affiliate_focus": "Rocket Mortgage, Better Mortgage, LendingTree",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 92,
     "mock_verdict": "APPROVED",
@@ -1799,7 +1799,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-03T12:51:25.094065"
+    "eligible_at": "2026-12-03T12:51:25.094065",
+    "published_at": "2026-12-05T21:13:36.807451",
+    "url": "https://ledgerspur.com/posts/how-to-lower-your-private-mortgage-insurance-pmi-and-cancel-it-early-80-ltv-guide.html",
+    "slug": "how-to-lower-your-private-mortgage-insurance-pmi-and-cancel-it-early-80-ltv-guide",
+    "meta_description": "Learn how to lower private mortgage insurance and cancel it early. Follow our 80% LTV guide to remove PMI fast and cut your monthly mortgage payments.",
+    "title": "How to Lower Your Private Mortgage Insurance (PMI) and Cancel It Early: 80% LTV Guide"
   },
   {
     "id": 73,
@@ -2626,5 +2631,29 @@
     },
     "mocked_at": "2026-12-05T04:10:16.448250",
     "eligible_at": "2026-12-07T04:10:16.448250"
+  },
+  {
+    "id": 106,
+    "topic": "best business credit cards for new llcs & sole proprietors in 2026: top cards with high limits and zero revenue required",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best business credit cards for new llc 2026",
+    "intent": "Transactional / Commercial",
+    "affiliate_focus": "Business Credit Cards (Chase Ink Business Cash, Amex Business Gold, Capital One Spark)",
+    "status": "pending",
+    "projected_rpm": "$95.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-05T21:13:36.811479"
+    },
+    "mocked_at": "2026-12-05T21:13:36.811479",
+    "eligible_at": "2026-12-07T21:13:36.811479"
   }
 ]
