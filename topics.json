@@ -1819,7 +1819,7 @@
     "target_keyword": "personal loan vs 401k loan to pay off debt",
     "intent": "commercial",
     "affiliate_focus": "SoFi, Upgrade, Empower 401k",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 93,
     "mock_verdict": "APPROVED",
@@ -1829,7 +1829,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-04T00:51:25.094065"
+    "eligible_at": "2026-12-04T00:51:25.094065",
+    "published_at": "2026-12-06T03:45:38.933314",
+    "url": "https://ledgerspur.com/posts/personal-loan-vs-401-k-loan-which-debt-payoff-option-carries-less-financial-risk.html",
+    "slug": "personal-loan-vs-401-k-loan-which-debt-payoff-option-carries-less-financial-risk",
+    "meta_description": "Comparing a personal loan vs 401(k) loan for debt payoff? Discover which option offers less financial risk, lower costs, and protects your retirement.",
+    "title": "Personal Loan vs 401(k) Loan: Which Debt Payoff Option Carries Less Financial Risk?"
   },
   {
     "id": 74,
@@ -2655,5 +2660,29 @@
     },
     "mocked_at": "2026-12-05T21:13:36.811479",
     "eligible_at": "2026-12-07T21:13:36.811479"
+  },
+  {
+    "id": 107,
+    "topic": "Best Personal Loans for Debt Consolidation (700+ Credit Score): Rates, Terms, and Zero-Fee Lenders in 2026",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best personal loans for debt consolidation 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "SoFi Personal Loans, LightStream, Marcus by Goldman Sachs",
+    "status": "pending",
+    "projected_rpm": "$72.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-06T03:45:38.937068"
+    },
+    "mocked_at": "2026-12-06T03:45:38.937068",
+    "eligible_at": "2026-12-08T03:45:38.937068"
   }
 ]
