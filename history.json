@@ -2035,5 +2035,35 @@
     "slug": "personal-loan-vs-401-k-loan-which-debt-payoff-option-carries-less-financial-risk",
     "meta_description": "Comparing a personal loan vs 401(k) loan for debt payoff? Discover which option offers less financial risk, lower costs, and protects your retirement.",
     "title": "Personal Loan vs 401(k) Loan: Which Debt Payoff Option Carries Less Financial Risk?"
+  },
+  {
+    "id": 74,
+    "topic": "Best Small Business Loans for Startups: SBA 7(a) vs Revenue-Based Working Capital",
+    "category": "Loans",
+    "tags": [
+      "Loans",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "best small business loans for startups sba 7a",
+    "intent": "commercial",
+    "affiliate_focus": "Lendio, Fundbox, Bluevine",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 94,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-04T12:51:25.094065",
+    "published_at": "2026-12-06T21:10:22.559370",
+    "url": "https://ledgerspur.com/posts/best-small-business-loans-for-startups-sba-7-a-vs-revenue-based-working-capital.html",
+    "slug": "best-small-business-loans-for-startups-sba-7-a-vs-revenue-based-working-capital",
+    "meta_description": "Looking for funding? Compare the best small business loans for startups, including SBA 7(a) loans and revenue-based working capital to find your best fit.",
+    "title": "Best Small Business Loans for Startups: SBA 7(a) vs Revenue-Based Working Capital"
   }
 ]
