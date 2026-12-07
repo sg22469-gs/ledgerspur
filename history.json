@@ -2065,5 +2065,35 @@
     "slug": "best-small-business-loans-for-startups-sba-7-a-vs-revenue-based-working-capital",
     "meta_description": "Looking for funding? Compare the best small business loans for startups, including SBA 7(a) loans and revenue-based working capital to find your best fit.",
     "title": "Best Small Business Loans for Startups: SBA 7(a) vs Revenue-Based Working Capital"
+  },
+  {
+    "id": 75,
+    "topic": "Roth 401(k) vs Traditional 401(k): Which Account Makes You Wealthier in Retirement?",
+    "category": "Investing",
+    "tags": [
+      "Investing",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "roth 401k vs traditional 401k retirement wealth",
+    "intent": "commercial",
+    "affiliate_focus": "Vanguard, Fidelity, Empower",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 95,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-05T00:51:25.094065",
+    "published_at": "2026-12-07T04:11:04.350294",
+    "url": "https://ledgerspur.com/posts/roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement.html",
+    "slug": "roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement",
+    "meta_description": "Compare Roth 401(k) vs. Traditional 401(k) to see which retirement account builds more wealth. Learn key tax rules to maximize your long-term savings.",
+    "title": "Roth 401(k) vs Traditional 401(k): Which Account Makes You Wealthier in Retirement?"
   }
 ]

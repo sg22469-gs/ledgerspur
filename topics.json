@@ -1879,7 +1879,7 @@
     "target_keyword": "roth 401k vs traditional 401k retirement wealth",
     "intent": "commercial",
     "affiliate_focus": "Vanguard, Fidelity, Empower",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 95,
     "mock_verdict": "APPROVED",
@@ -1889,7 +1889,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-05T00:51:25.094065"
+    "eligible_at": "2026-12-05T00:51:25.094065",
+    "published_at": "2026-12-07T04:11:04.350294",
+    "url": "https://ledgerspur.com/posts/roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement.html",
+    "slug": "roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement",
+    "meta_description": "Compare Roth 401(k) vs. Traditional 401(k) to see which retirement account builds more wealth. Learn key tax rules to maximize your long-term savings.",
+    "title": "Roth 401(k) vs Traditional 401(k): Which Account Makes You Wealthier in Retirement?"
   },
   {
     "id": 76,
@@ -2713,5 +2718,29 @@
     },
     "mocked_at": "2026-12-06T21:10:22.565231",
     "eligible_at": "2026-12-08T21:10:22.565231"
+  },
+  {
+    "id": 109,
+    "topic": "Wealthfront vs Betterment (2026 Review): Which Robo-Advisor Maximizes Tax-Loss Harvesting?",
+    "category": "Reviews",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "wealthfront vs betterment tax loss harvesting 2026",
+    "intent": "Commercial / Decision-stage",
+    "affiliate_focus": "Wealthfront, Betterment, M1 Finance robo-advisor affiliate programs",
+    "status": "pending",
+    "projected_rpm": "$85 - $130",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-07T04:11:04.355082"
+    },
+    "mocked_at": "2026-12-07T04:11:04.355082",
+    "eligible_at": "2026-12-09T04:11:04.355082"
   }
 ]
