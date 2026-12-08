@@ -2126,5 +2126,35 @@
     "meta_description": "Average US credit card APRs hit 21.5%. Discover 3 immediate action moves you can take today to lower your high interest rate and beat the debt crunch.",
     "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
     "is_trending": true
+  },
+  {
+    "id": 77,
+    "topic": "How to Buy Physical Gold & Silver Inside a Self-Directed IRA: IRS Rules and Custodians",
+    "category": "Investing",
+    "tags": [
+      "Investing",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "buy gold in self directed ira irs approved custodians",
+    "intent": "commercial",
+    "affiliate_focus": "Augusta Precious Metals, Birch Gold Group",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 97,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-06T00:51:25.094065",
+    "published_at": "2026-12-08T23:58:47.170119",
+    "url": "https://ledgerspur.com/posts/how-to-buy-physical-gold-silver-inside-a-self-directed-ira-irs-rules-and-custodians.html",
+    "slug": "how-to-buy-physical-gold-silver-inside-a-self-directed-ira-irs-rules-and-custodians",
+    "meta_description": "Learn how to buy physical gold and silver in a Self-Directed IRA. Discover IRS purity rules, eligible custodians, and steps to secure precious metals.",
+    "title": "How to Buy Physical Gold & Silver Inside a Self-Directed IRA: IRS Rules and Custodians"
   }
 ]

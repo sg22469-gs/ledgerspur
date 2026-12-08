@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -1939,7 +1939,7 @@
     "target_keyword": "buy gold in self directed ira irs approved custodians",
     "intent": "commercial",
     "affiliate_focus": "Augusta Precious Metals, Birch Gold Group",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 97,
     "mock_verdict": "APPROVED",
@@ -1949,7 +1949,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-06T00:51:25.094065"
+    "eligible_at": "2026-12-06T00:51:25.094065",
+    "published_at": "2026-12-08T23:58:47.170119",
+    "url": "https://ledgerspur.com/posts/how-to-buy-physical-gold-silver-inside-a-self-directed-ira-irs-rules-and-custodians.html",
+    "slug": "how-to-buy-physical-gold-silver-inside-a-self-directed-ira-irs-rules-and-custodians",
+    "meta_description": "Learn how to buy physical gold and silver in a Self-Directed IRA. Discover IRS purity rules, eligible custodians, and steps to secure precious metals.",
+    "title": "How to Buy Physical Gold & Silver Inside a Self-Directed IRA: IRS Rules and Custodians"
   },
   {
     "id": 78,
@@ -2771,5 +2776,29 @@
     },
     "mocked_at": "2026-12-08T02:51:53.295314",
     "eligible_at": "2026-12-10T02:51:53.295314"
+  },
+  {
+    "id": 111,
+    "topic": "Best Personal Loans for Excellent Credit in 2026: Lowest APRs & Zero Origination Fees",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best personal loans for excellent credit 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "LightStream, SoFi Personal Loans, Marcus by Goldman Sachs, Discover Financial Services",
+    "status": "pending",
+    "projected_rpm": "$115.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-08T23:58:47.174366"
+    },
+    "mocked_at": "2026-12-08T23:58:47.174366",
+    "eligible_at": "2026-12-10T23:58:47.174366"
   }
 ]
