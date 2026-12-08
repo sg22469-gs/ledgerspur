@@ -1826,26 +1826,6 @@
     "is_trending": true
   },
   {
-    "id": 92,
-    "topic": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
-    "category": "Credit Cards",
-    "tags": [
-      "Credit Cards",
-      "Trending",
-      "Market Alert"
-    ],
-    "target_keyword": "credit card apr crunch average us rate hits 21 5 3 immediate action moves",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-04T01:27:23.517113",
-    "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
-    "slug": "credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves",
-    "meta_description": "Credit card APRs have surged to an average of 21.5%. Protect your wallet with these 3 immediate action moves to reduce debt and manage high interest rates.",
-    "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
-    "is_trending": true
-  },
-  {
     "id": 93,
     "topic": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
     "category": "Banking",
@@ -2125,5 +2105,26 @@
     "slug": "how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth",
     "meta_description": "Build long-term wealth effortlessly with a three-fund portfolio. Discover how lazy investors use simple low-cost index funds to beat the market today.",
     "title": "How to Build a Three-Fund Portfolio: The Lazy Investor Guide to Market-Beating Wealth"
+  },
+  {
+    "id": 999342,
+    "topic": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
+    "category": "Credit Cards",
+    "tags": [
+      "Credit Card Debt",
+      "APR Hike",
+      "Balance Transfer",
+      "Emergency Plan"
+    ],
+    "target_keyword": "credit card apr crunch average us rate hits 21 5 3 immediate action moves",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-08T05:57:07.241444",
+    "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
+    "slug": "credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves",
+    "meta_description": "Average US credit card APRs hit 21.5%. Discover 3 immediate action moves you can take today to lower your high interest rate and beat the debt crunch.",
+    "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
+    "is_trending": true
   }
 ]
