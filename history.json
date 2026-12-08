@@ -2095,5 +2095,35 @@
     "slug": "roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement",
     "meta_description": "Compare Roth 401(k) vs. Traditional 401(k) to see which retirement account builds more wealth. Learn key tax rules to maximize your long-term savings.",
     "title": "Roth 401(k) vs Traditional 401(k): Which Account Makes You Wealthier in Retirement?"
+  },
+  {
+    "id": 76,
+    "topic": "How to Build a Three-Fund Portfolio: The Lazy Investor Guide to Market-Beating Wealth",
+    "category": "Investing",
+    "tags": [
+      "Investing",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "three fund portfolio vanguard fidelity bogleheads",
+    "intent": "commercial",
+    "affiliate_focus": "Vanguard VTI, BND, VXUS, Fidelity",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 96,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-05T12:51:25.094065",
+    "published_at": "2026-12-08T02:51:53.289667",
+    "url": "https://ledgerspur.com/posts/how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth.html",
+    "slug": "how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth",
+    "meta_description": "Build long-term wealth effortlessly with a three-fund portfolio. Discover how lazy investors use simple low-cost index funds to beat the market today.",
+    "title": "How to Build a Three-Fund Portfolio: The Lazy Investor Guide to Market-Beating Wealth"
   }
 ]

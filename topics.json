@@ -1909,7 +1909,7 @@
     "target_keyword": "three fund portfolio vanguard fidelity bogleheads",
     "intent": "commercial",
     "affiliate_focus": "Vanguard VTI, BND, VXUS, Fidelity",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 96,
     "mock_verdict": "APPROVED",
@@ -1919,7 +1919,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-05T12:51:25.094065"
+    "eligible_at": "2026-12-05T12:51:25.094065",
+    "published_at": "2026-12-08T02:51:53.289667",
+    "url": "https://ledgerspur.com/posts/how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth.html",
+    "slug": "how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth",
+    "meta_description": "Build long-term wealth effortlessly with a three-fund portfolio. Discover how lazy investors use simple low-cost index funds to beat the market today.",
+    "title": "How to Build a Three-Fund Portfolio: The Lazy Investor Guide to Market-Beating Wealth"
   },
   {
     "id": 77,
@@ -2742,5 +2747,29 @@
     },
     "mocked_at": "2026-12-07T04:11:04.355082",
     "eligible_at": "2026-12-09T04:11:04.355082"
+  },
+  {
+    "id": 110,
+    "topic": "Best Student Loan Refinancing Lenders of 2026: How High Earners Lower Interest Rates & Pay Off Debt Faster",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best student loan refinancing lenders 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "SoFi, Earnest, Laurel Road, Splash Financial",
+    "status": "pending",
+    "projected_rpm": "$78.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-08T02:51:53.295314"
+    },
+    "mocked_at": "2026-12-08T02:51:53.295314",
+    "eligible_at": "2026-12-10T02:51:53.295314"
   }
 ]
