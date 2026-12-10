@@ -1826,26 +1826,6 @@
     "is_trending": true
   },
   {
-    "id": 93,
-    "topic": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
-    "category": "Banking",
-    "tags": [
-      "Banking",
-      "Trending",
-      "Market Alert"
-    ],
-    "target_keyword": "federal reserve rate watch what today s treasury moves mean for your high yield savings",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-04T01:27:23.535261",
-    "url": "https://ledgerspur.com/posts/federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings.html",
-    "slug": "federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings",
-    "meta_description": "Track Federal Reserve signals and Treasury yield moves to see how your high-yield savings rate will change. Learn how to maximize your cash today.",
-    "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
-    "is_trending": true
-  },
-  {
     "id": 69,
     "topic": "How to Consolidate $25,000 in Credit Card Debt with a Single Low-APR Personal Loan",
     "category": "Loans",
@@ -2186,5 +2166,26 @@
     "slug": "mega-backdoor-roth-ira-explained-how-high-earners-save-up-to-69-000-completely-tax-free",
     "meta_description": "Learn how the Mega Backdoor Roth IRA allows high earners to save up to $69,000 completely tax-free. Explore the rules, limits, and simple setup steps.",
     "title": "Mega Backdoor Roth IRA Explained: How High Earners Save Up to $69,000 Completely Tax-Free"
+  },
+  {
+    "id": 999344,
+    "topic": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
+    "category": "Banking",
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "HYSA",
+      "Market Alert"
+    ],
+    "target_keyword": "federal reserve rate watch what today s treasury moves mean for your high yield savings",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-10T07:18:04.724707",
+    "url": "https://ledgerspur.com/posts/federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings.html",
+    "slug": "federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings",
+    "meta_description": "Discover how Federal Reserve rate moves and Treasury yield shifts impact your high-yield savings account. Learn what shifting Fed trends mean for you.",
+    "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
+    "is_trending": true
   }
 ]
