@@ -2187,5 +2187,35 @@
     "meta_description": "Discover how Federal Reserve rate moves and Treasury yield shifts impact your high-yield savings account. Learn what shifting Fed trends mean for you.",
     "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
     "is_trending": true
+  },
+  {
+    "id": 79,
+    "topic": "Target Date Funds vs S&P 500 Index Funds: Which Generates Superior 30-Year Returns?",
+    "category": "Investing",
+    "tags": [
+      "Investing",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "target date fund vs sp 500 index fund returns",
+    "intent": "commercial",
+    "affiliate_focus": "Vanguard Target Retirement, VOO, SPY",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 92,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-07T00:51:25.094065",
+    "published_at": "2026-12-11T06:28:53.959728",
+    "url": "https://ledgerspur.com/posts/target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns.html",
+    "slug": "target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns",
+    "meta_description": "Target Date Funds vs S&P 500 Index Funds: Compare 30-year returns, risk, and wealth growth to discover which investment wins for long-term retirement.",
+    "title": "Target Date Funds vs S&P 500 Index Funds: Which Generates Superior 30-Year Returns?"
   }
 ]

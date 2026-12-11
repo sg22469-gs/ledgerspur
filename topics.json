@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -1999,7 +1999,7 @@
     "target_keyword": "target date fund vs sp 500 index fund returns",
     "intent": "commercial",
     "affiliate_focus": "Vanguard Target Retirement, VOO, SPY",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 92,
     "mock_verdict": "APPROVED",
@@ -2009,7 +2009,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-07T00:51:25.094065"
+    "eligible_at": "2026-12-07T00:51:25.094065",
+    "published_at": "2026-12-11T06:28:53.959728",
+    "url": "https://ledgerspur.com/posts/target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns.html",
+    "slug": "target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns",
+    "meta_description": "Target Date Funds vs S&P 500 Index Funds: Compare 30-year returns, risk, and wealth growth to discover which investment wins for long-term retirement.",
+    "title": "Target Date Funds vs S&P 500 Index Funds: Which Generates Superior 30-Year Returns?"
   },
   {
     "id": 80,
@@ -2829,5 +2834,29 @@
     },
     "mocked_at": "2026-12-10T04:00:59.148849",
     "eligible_at": "2026-12-12T04:00:59.148849"
+  },
+  {
+    "id": 113,
+    "topic": "Robinhood Gold Review (2026): Is the 3% IRA Match & 5% APY Worth the $60 Annual Fee?",
+    "category": "Reviews",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "robinhood gold review 3 percent ira match",
+    "intent": "Commercial",
+    "affiliate_focus": "Investment Platforms & Brokerage Accounts",
+    "status": "pending",
+    "projected_rpm": "$72.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-11T06:28:53.964837"
+    },
+    "mocked_at": "2026-12-11T06:28:53.964837",
+    "eligible_at": "2026-12-13T06:28:53.964837"
   }
 ]
