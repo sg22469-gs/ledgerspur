@@ -2029,7 +2029,7 @@
     "target_keyword": "municipal bonds tax free yield passive income",
     "intent": "commercial",
     "affiliate_focus": "Vanguard VTEB, iShares MUB, Schwab",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 93,
     "mock_verdict": "APPROVED",
@@ -2039,7 +2039,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-07T12:51:25.094065"
+    "eligible_at": "2026-12-07T12:51:25.094065",
+    "published_at": "2026-12-12T06:26:59.267632",
+    "url": "https://ledgerspur.com/posts/municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers.html",
+    "slug": "municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers",
+    "meta_description": "Discover how high earners use municipal bonds to earn passive income. Learn to unlock triple tax-free yields and keep more of your investment returns.",
+    "title": "Municipal Bonds for High Tax Brackets: Triple Tax-Free Yields for Passive Income Savers"
   },
   {
     "id": 81,
@@ -2858,5 +2863,29 @@
     },
     "mocked_at": "2026-12-11T06:28:53.964837",
     "eligible_at": "2026-12-13T06:28:53.964837"
+  },
+  {
+    "id": 114,
+    "topic": "Best 0% APR Balance Transfer Credit Cards of 2026: How to Stop Paying Interest for Up to 21 Months",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best 0 apr balance transfer credit cards 2026",
+    "intent": "Transactional / Commercial",
+    "affiliate_focus": "Balance Transfer Credit Cards (Citi, Wells Fargo, Chase, Discover)",
+    "status": "pending",
+    "projected_rpm": "$85 - $130",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-12T06:26:59.272839"
+    },
+    "mocked_at": "2026-12-12T06:26:59.272839",
+    "eligible_at": "2026-12-14T06:26:59.272839"
   }
 ]

@@ -2217,5 +2217,35 @@
     "slug": "target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns",
     "meta_description": "Target Date Funds vs S&P 500 Index Funds: Compare 30-year returns, risk, and wealth growth to discover which investment wins for long-term retirement.",
     "title": "Target Date Funds vs S&P 500 Index Funds: Which Generates Superior 30-Year Returns?"
+  },
+  {
+    "id": 80,
+    "topic": "Municipal Bonds for High Tax Brackets: Triple Tax-Free Yields for Passive Income Savers",
+    "category": "Investing",
+    "tags": [
+      "Investing",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "municipal bonds tax free yield passive income",
+    "intent": "commercial",
+    "affiliate_focus": "Vanguard VTEB, iShares MUB, Schwab",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 93,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-07T12:51:25.094065",
+    "published_at": "2026-12-12T06:26:59.267632",
+    "url": "https://ledgerspur.com/posts/municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers.html",
+    "slug": "municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers",
+    "meta_description": "Discover how high earners use municipal bonds to earn passive income. Learn to unlock triple tax-free yields and keep more of your investment returns.",
+    "title": "Municipal Bonds for High Tax Brackets: Triple Tax-Free Yields for Passive Income Savers"
   }
 ]
