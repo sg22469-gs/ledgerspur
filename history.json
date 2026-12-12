@@ -2087,27 +2087,6 @@
     "title": "How to Build a Three-Fund Portfolio: The Lazy Investor Guide to Market-Beating Wealth"
   },
   {
-    "id": 999342,
-    "topic": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
-    "category": "Credit Cards",
-    "tags": [
-      "Credit Card Debt",
-      "APR Hike",
-      "Balance Transfer",
-      "Emergency Plan"
-    ],
-    "target_keyword": "credit card apr crunch average us rate hits 21 5 3 immediate action moves",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-08T05:57:07.241444",
-    "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
-    "slug": "credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves",
-    "meta_description": "Average US credit card APRs hit 21.5%. Discover 3 immediate action moves you can take today to lower your high interest rate and beat the debt crunch.",
-    "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
-    "is_trending": true
-  },
-  {
     "id": 77,
     "topic": "How to Buy Physical Gold & Silver Inside a Self-Directed IRA: IRS Rules and Custodians",
     "category": "Investing",
@@ -2247,5 +2226,26 @@
     "slug": "municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers",
     "meta_description": "Discover how high earners use municipal bonds to earn passive income. Learn to unlock triple tax-free yields and keep more of your investment returns.",
     "title": "Municipal Bonds for High Tax Brackets: Triple Tax-Free Yields for Passive Income Savers"
+  },
+  {
+    "id": 999346,
+    "topic": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
+    "category": "Credit Cards",
+    "tags": [
+      "Credit Card Debt",
+      "APR Hike",
+      "Balance Transfer",
+      "Emergency Plan"
+    ],
+    "target_keyword": "credit card apr crunch average us rate hits 21 5 3 immediate action moves",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-12T09:03:34.199683",
+    "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
+    "slug": "credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves",
+    "meta_description": "Average US credit card APR hits 21.5%. Learn 3 immediate action steps to lower your interest rates, reduce debt, and take back control of your money.",
+    "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
+    "is_trending": true
   }
 ]
