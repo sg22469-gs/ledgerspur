@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2059,7 +2059,7 @@
     "target_keyword": "50 30 20 budget template young professionals 2026",
     "intent": "commercial",
     "affiliate_focus": "YNAB, Monarch Money, Copilot Money",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 94,
     "mock_verdict": "APPROVED",
@@ -2069,7 +2069,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-08T00:51:25.094065"
+    "eligible_at": "2026-12-08T00:51:25.094065",
+    "published_at": "2026-12-13T05:07:40.600240",
+    "url": "https://ledgerspur.com/posts/the-50-30-20-budgeting-rule-complete-spreadsheet-template-for-young-professionals-in-2026.html",
+    "slug": "the-50-30-20-budgeting-rule-complete-spreadsheet-template-for-young-professionals-in-2026",
+    "meta_description": "Master the 50/30/20 budget rule for 2026. Download our free spreadsheet template designed to help young professionals track spending and grow wealth easily.",
+    "title": "The 50/30/20 Budgeting Rule: Complete Spreadsheet Template for Young Professionals in 2026"
   },
   {
     "id": 82,
@@ -2887,5 +2892,29 @@
     },
     "mocked_at": "2026-12-12T06:26:59.272839",
     "eligible_at": "2026-12-14T06:26:59.272839"
+  },
+  {
+    "id": 115,
+    "topic": "Best Savings Accounts for Freelancers & 1099 Contractors: Quarterly Tax Reserves (2026 Guide)",
+    "category": "Banking",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best savings accounts for freelancers & 1099 contr",
+    "intent": "commercial",
+    "affiliate_focus": "Found, Lili, Novo, SoFi",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-13T05:07:40.606804"
+    },
+    "mocked_at": "2026-12-13T05:07:40.606804",
+    "eligible_at": "2026-12-15T05:07:40.606804"
   }
 ]

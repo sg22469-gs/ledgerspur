@@ -2247,5 +2247,35 @@
     "meta_description": "Average US credit card APR hits 21.5%. Learn 3 immediate action steps to lower your interest rates, reduce debt, and take back control of your money.",
     "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
     "is_trending": true
+  },
+  {
+    "id": 81,
+    "topic": "The 50/30/20 Budgeting Rule: Complete Spreadsheet Template for Young Professionals in 2026",
+    "category": "Reviews",
+    "tags": [
+      "Reviews",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "50 30 20 budget template young professionals 2026",
+    "intent": "commercial",
+    "affiliate_focus": "YNAB, Monarch Money, Copilot Money",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 94,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-08T00:51:25.094065",
+    "published_at": "2026-12-13T05:07:40.600240",
+    "url": "https://ledgerspur.com/posts/the-50-30-20-budgeting-rule-complete-spreadsheet-template-for-young-professionals-in-2026.html",
+    "slug": "the-50-30-20-budgeting-rule-complete-spreadsheet-template-for-young-professionals-in-2026",
+    "meta_description": "Master the 50/30/20 budget rule for 2026. Download our free spreadsheet template designed to help young professionals track spending and grow wealth easily.",
+    "title": "The 50/30/20 Budgeting Rule: Complete Spreadsheet Template for Young Professionals in 2026"
   }
 ]
