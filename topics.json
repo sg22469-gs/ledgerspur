@@ -2089,7 +2089,7 @@
     "target_keyword": "empower personal capital vs quicken simplifi review",
     "intent": "commercial",
     "affiliate_focus": "Empower Personal Dashboard, Quicken Simplifi",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 95,
     "mock_verdict": "APPROVED",
@@ -2099,7 +2099,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-08T12:51:25.094065"
+    "eligible_at": "2026-12-08T12:51:25.094065",
+    "published_at": "2026-12-14T04:16:35.767478",
+    "url": "https://ledgerspur.com/posts/empower-personal-capital-vs-quicken-simplifi-best-net-worth-fee-tracker-review.html",
+    "slug": "empower-personal-capital-vs-quicken-simplifi-best-net-worth-fee-tracker-review",
+    "meta_description": "Compare Empower (Personal Capital) vs Quicken Simplifi. Discover the best app to track your net worth, investment fees, and overall personal budget.",
+    "title": "Empower (Personal Capital) vs Quicken Simplifi: Best Net Worth & Fee Tracker Review"
   },
   {
     "id": 83,
@@ -2916,5 +2921,29 @@
     },
     "mocked_at": "2026-12-13T05:07:40.606804",
     "eligible_at": "2026-12-15T05:07:40.606804"
+  },
+  {
+    "id": 116,
+    "topic": "DSCR Loans for Real Estate Investors (2026): How to Finance Rental Properties Without Tax Returns or Income Verification",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "dscr loans real estate investors 2026",
+    "intent": "Transactional / Commercial",
+    "affiliate_focus": "DSCR Mortgage Lenders & Investor Financing Networks (Kiavi, Griffin Funding, Visio Financial)",
+    "status": "pending",
+    "projected_rpm": "$78.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-14T04:16:35.774050"
+    },
+    "mocked_at": "2026-12-14T04:16:35.774050",
+    "eligible_at": "2026-12-16T04:16:35.774050"
   }
 ]
