@@ -2119,7 +2119,7 @@
     "target_keyword": "best savings account for 1099 freelancers taxes",
     "intent": "commercial",
     "affiliate_focus": "Found Banking, Lili, Novo, SoFi",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 96,
     "mock_verdict": "APPROVED",
@@ -2129,7 +2129,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-09T00:51:25.094065"
+    "eligible_at": "2026-12-09T00:51:25.094065",
+    "published_at": "2026-12-15T10:42:47.496104",
+    "url": "https://ledgerspur.com/posts/best-high-yield-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves.html",
+    "slug": "best-high-yield-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves",
+    "meta_description": "Discover top high-yield savings accounts for freelancers and 1099 contractors. Earn interest on quarterly tax reserves and maximize your income today.",
+    "title": "Best High-Yield Savings Accounts for Freelancers & 1099 Contractors: Quarterly Tax Reserves"
   },
   {
     "id": 84,
@@ -2945,5 +2950,29 @@
     },
     "mocked_at": "2026-12-14T04:16:35.774050",
     "eligible_at": "2026-12-16T04:16:35.774050"
+  },
+  {
+    "id": 117,
+    "topic": "best student loan refinance lenders of 2026: top options to lower your interest rate and monthly payment",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best student loan refinance lenders 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "SoFi, Earnest, Laurel Road, Splash Financial, ELFI",
+    "status": "pending",
+    "projected_rpm": "$145",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-15T10:42:47.504950"
+    },
+    "mocked_at": "2026-12-15T10:42:47.504950",
+    "eligible_at": "2026-12-17T10:42:47.504950"
   }
 ]
