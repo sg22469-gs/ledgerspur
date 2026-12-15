@@ -1806,26 +1806,6 @@
     "title": "Credit Card Retention Offers: How to Get Your Annual Fee Waived or Offset with One Phone Call"
   },
   {
-    "id": 91,
-    "topic": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
-    "category": "Banking",
-    "tags": [
-      "Banking",
-      "Trending",
-      "Market Alert"
-    ],
-    "target_keyword": "breaking top us banks adjust cd rates lock in 4 8 before next fed meeting",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-04T01:27:23.493301",
-    "url": "https://ledgerspur.com/posts/breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting.html",
-    "slug": "breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting",
-    "meta_description": "Top US banks adjust CD rates ahead of the next Fed meeting. Lock in 4.8%+ APY now before yields drop. Compare the best high-yield CD offers today.",
-    "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
-    "is_trending": true
-  },
-  {
     "id": 69,
     "topic": "How to Consolidate $25,000 in Credit Card Debt with a Single Low-APR Personal Loan",
     "category": "Loans",
@@ -2337,5 +2317,26 @@
     "slug": "best-high-yield-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves",
     "meta_description": "Discover top high-yield savings accounts for freelancers and 1099 contractors. Earn interest on quarterly tax reserves and maximize your income today.",
     "title": "Best High-Yield Savings Accounts for Freelancers & 1099 Contractors: Quarterly Tax Reserves"
+  },
+  {
+    "id": 999349,
+    "topic": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
+    "category": "Banking",
+    "tags": [
+      "CD Rates",
+      "Banking Alert",
+      "Fixed Income",
+      "Best Rates"
+    ],
+    "target_keyword": "breaking top us banks adjust cd rates lock in 4 8 before next fed meeting",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-15T13:38:49.061958",
+    "url": "https://ledgerspur.com/posts/breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting.html",
+    "slug": "breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting",
+    "meta_description": "Top US banks are adjusting CD rates. Lock in guaranteed returns of 4.8% APY or higher before the next Fed meeting. Compare the best CD deals today.",
+    "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
+    "is_trending": true
   }
 ]
