@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2149,7 +2149,7 @@
     "target_keyword": "betterment cash reserve vs wealthfront cash account",
     "intent": "commercial",
     "affiliate_focus": "Betterment, Wealthfront",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 97,
     "mock_verdict": "APPROVED",
@@ -2159,7 +2159,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-09T12:51:25.094065"
+    "eligible_at": "2026-12-09T12:51:25.094065",
+    "published_at": "2026-12-16T06:25:08.540573",
+    "url": "https://ledgerspur.com/posts/betterment-cash-reserve-vs-wealthfront-cash-account-the-battle-of-fintech-hysa-accounts.html",
+    "slug": "betterment-cash-reserve-vs-wealthfront-cash-account-the-battle-of-fintech-hysa-accounts",
+    "meta_description": "Compare Betterment Cash Reserve vs Wealthfront Cash Account. Find out which top fintech HYSA offers higher APYs, lower fees, and better cash features.",
+    "title": "Betterment Cash Reserve vs Wealthfront Cash Account: The Battle of Fintech HYSA Accounts"
   },
   {
     "id": 85,
@@ -2974,5 +2979,29 @@
     },
     "mocked_at": "2026-12-15T10:42:47.504950",
     "eligible_at": "2026-12-17T10:42:47.504950"
+  },
+  {
+    "id": 118,
+    "topic": "Best Physician Mortgage Loans of 2026: 0% Down Payment Loans with No PMI for Doctors & Dentists",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best physician mortgage loans 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Specialized mortgage lenders, physician loan origination platforms, doctor mortgage refinancing",
+    "status": "pending",
+    "projected_rpm": "$85 - $135",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-16T06:25:08.544630"
+    },
+    "mocked_at": "2026-12-16T06:25:08.544630",
+    "eligible_at": "2026-12-18T06:25:08.544630"
   }
 ]

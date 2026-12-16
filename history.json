@@ -2338,5 +2338,35 @@
     "meta_description": "Top US banks are adjusting CD rates. Lock in guaranteed returns of 4.8% APY or higher before the next Fed meeting. Compare the best CD deals today.",
     "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
     "is_trending": true
+  },
+  {
+    "id": 84,
+    "topic": "Betterment Cash Reserve vs Wealthfront Cash Account: The Battle of Fintech HYSA Accounts",
+    "category": "Reviews",
+    "tags": [
+      "Reviews",
+      "Personal Finance",
+      "US Wealth",
+      "2026 Guide"
+    ],
+    "target_keyword": "betterment cash reserve vs wealthfront cash account",
+    "intent": "commercial",
+    "affiliate_focus": "Betterment, Wealthfront",
+    "status": "published",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 97,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9.5/10",
+      "affiliate_readiness": "High Conversion Direct Match",
+      "audit_timestamp": "2026-11-24T00:51:25.094065"
+    },
+    "mocked_at": "2026-11-24T00:51:25.094065",
+    "eligible_at": "2026-12-09T12:51:25.094065",
+    "published_at": "2026-12-16T06:25:08.540573",
+    "url": "https://ledgerspur.com/posts/betterment-cash-reserve-vs-wealthfront-cash-account-the-battle-of-fintech-hysa-accounts.html",
+    "slug": "betterment-cash-reserve-vs-wealthfront-cash-account-the-battle-of-fintech-hysa-accounts",
+    "meta_description": "Compare Betterment Cash Reserve vs Wealthfront Cash Account. Find out which top fintech HYSA offers higher APYs, lower fees, and better cash features.",
+    "title": "Betterment Cash Reserve vs Wealthfront Cash Account: The Battle of Fintech HYSA Accounts"
   }
 ]
