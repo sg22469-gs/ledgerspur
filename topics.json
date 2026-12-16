@@ -2179,7 +2179,7 @@
     "target_keyword": "monarch money vs pocketguard overspending app review",
     "intent": "commercial",
     "affiliate_focus": "Monarch Money, PocketGuard, YNAB",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 91,
     "mock_verdict": "APPROVED",
@@ -2189,7 +2189,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-10T00:51:25.094065"
+    "eligible_at": "2026-12-10T00:51:25.094065",
+    "published_at": "2026-12-16T21:37:00.778663",
+    "url": "https://ledgerspur.com/posts/monarch-money-vs-pocketguard-which-personal-finance-app-prevents-overspending.html",
+    "slug": "monarch-money-vs-pocketguard-which-personal-finance-app-prevents-overspending",
+    "meta_description": "Compare Monarch Money vs PocketGuard to see which budgeting app prevents overspending. Find the best US personal finance tool to manage your budget.",
+    "title": "Monarch Money vs PocketGuard: Which Personal Finance App Prevents Overspending?"
   },
   {
     "id": 86,
@@ -3003,5 +3008,29 @@
     },
     "mocked_at": "2026-12-16T06:25:08.544630",
     "eligible_at": "2026-12-18T06:25:08.544630"
+  },
+  {
+    "id": 119,
+    "topic": "Best Business Credit Cards for Digital Ad Spend in 2026: Earn Up to 5x Points on Meta & Google Ads",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best business credit card for digital advertising spend",
+    "intent": "Commercial",
+    "affiliate_focus": "Chase Ink Business Preferred, American Express Business Gold Card, Brex",
+    "status": "pending",
+    "projected_rpm": "$85 - $120",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-16T21:37:00.782640"
+    },
+    "mocked_at": "2026-12-16T21:37:00.782640",
+    "eligible_at": "2026-12-18T21:37:00.782640"
   }
 ]
