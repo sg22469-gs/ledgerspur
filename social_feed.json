@@ -8,6 +8,19 @@
   "favicon": "https://ledgerspur.com/assets/images/logo.png",
   "items": [
     {
+      "id": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
+      "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
+      "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
+      "summary": "Average US credit card APR hits 21.5%. Discover 3 immediate action moves to lower your interest rate, beat the debt crunch, and save your money today.",
+      "image": "https://ledgerspur.com/assets/images/og-credit-cards.png",
+      "tags": [
+        "Credit Cards",
+        "Finance",
+        "LedgerSpur"
+      ],
+      "date_published": "2026-12-16T23:42:47.031295Z"
+    },
+    {
       "id": "https://ledgerspur.com/posts/monarch-money-vs-pocketguard-which-personal-finance-app-prevents-overspending.html",
       "url": "https://ledgerspur.com/posts/monarch-money-vs-pocketguard-which-personal-finance-app-prevents-overspending.html",
       "title": "Monarch Money vs PocketGuard: Which Personal Finance App Prevents Overspending?",
@@ -18,7 +31,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870767Z"
+      "date_published": "2026-12-16T23:42:47.031304Z"
     },
     {
       "id": "https://ledgerspur.com/posts/betterment-cash-reserve-vs-wealthfront-cash-account-the-battle-of-fintech-hysa-accounts.html",
@@ -31,7 +44,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870775Z"
+      "date_published": "2026-12-16T23:42:47.031309Z"
     },
     {
       "id": "https://ledgerspur.com/posts/breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting.html",
@@ -44,7 +57,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870778Z"
+      "date_published": "2026-12-16T23:42:47.031313Z"
     },
     {
       "id": "https://ledgerspur.com/posts/best-high-yield-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves.html",
@@ -57,7 +70,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870780Z"
+      "date_published": "2026-12-16T23:42:47.031315Z"
     },
     {
       "id": "https://ledgerspur.com/posts/empower-personal-capital-vs-quicken-simplifi-best-net-worth-fee-tracker-review.html",
@@ -70,7 +83,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870782Z"
+      "date_published": "2026-12-16T23:42:47.031318Z"
     },
     {
       "id": "https://ledgerspur.com/posts/the-50-30-20-budgeting-rule-complete-spreadsheet-template-for-young-professionals-in-2026.html",
@@ -83,20 +96,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870784Z"
-    },
-    {
-      "id": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
-      "url": "https://ledgerspur.com/posts/credit-card-apr-crunch-average-us-rate-hits-21-5-3-immediate-action-moves.html",
-      "title": "Credit Card APR Crunch: Average US Rate Hits 21.5% — 3 Immediate Action Moves",
-      "summary": "Average US credit card APR hits 21.5%. Learn 3 immediate action steps to lower your interest rates, reduce debt, and take back control of your money.",
-      "image": "https://ledgerspur.com/assets/images/og-credit-cards.png",
-      "tags": [
-        "Credit Cards",
-        "Finance",
-        "LedgerSpur"
-      ],
-      "date_published": "2026-12-16T21:37:28.870786Z"
+      "date_published": "2026-12-16T23:42:47.031321Z"
     },
     {
       "id": "https://ledgerspur.com/posts/municipal-bonds-for-high-tax-brackets-triple-tax-free-yields-for-passive-income-savers.html",
@@ -109,7 +109,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870788Z"
+      "date_published": "2026-12-16T23:42:47.031324Z"
     },
     {
       "id": "https://ledgerspur.com/posts/target-date-funds-vs-s-p-500-index-funds-which-generates-superior-30-year-returns.html",
@@ -122,7 +122,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870789Z"
+      "date_published": "2026-12-16T23:42:47.031327Z"
     },
     {
       "id": "https://ledgerspur.com/posts/federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings.html",
@@ -135,7 +135,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870791Z"
+      "date_published": "2026-12-16T23:42:47.031330Z"
     },
     {
       "id": "https://ledgerspur.com/posts/mega-backdoor-roth-ira-explained-how-high-earners-save-up-to-69-000-completely-tax-free.html",
@@ -148,7 +148,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870793Z"
+      "date_published": "2026-12-16T23:42:47.031332Z"
     },
     {
       "id": "https://ledgerspur.com/posts/how-to-buy-physical-gold-silver-inside-a-self-directed-ira-irs-rules-and-custodians.html",
@@ -161,7 +161,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870795Z"
+      "date_published": "2026-12-16T23:42:47.031335Z"
     },
     {
       "id": "https://ledgerspur.com/posts/how-to-build-a-three-fund-portfolio-the-lazy-investor-guide-to-market-beating-wealth.html",
@@ -174,7 +174,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870797Z"
+      "date_published": "2026-12-16T23:42:47.031338Z"
     },
     {
       "id": "https://ledgerspur.com/posts/roth-401-k-vs-traditional-401-k-which-account-makes-you-wealthier-in-retirement.html",
@@ -187,7 +187,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870798Z"
+      "date_published": "2026-12-16T23:42:47.031340Z"
     },
     {
       "id": "https://ledgerspur.com/posts/best-small-business-loans-for-startups-sba-7-a-vs-revenue-based-working-capital.html",
@@ -200,7 +200,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870800Z"
+      "date_published": "2026-12-16T23:42:47.031343Z"
     },
     {
       "id": "https://ledgerspur.com/posts/personal-loan-vs-401-k-loan-which-debt-payoff-option-carries-less-financial-risk.html",
@@ -213,7 +213,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870802Z"
+      "date_published": "2026-12-16T23:42:47.031346Z"
     },
     {
       "id": "https://ledgerspur.com/posts/how-to-lower-your-private-mortgage-insurance-pmi-and-cancel-it-early-80-ltv-guide.html",
@@ -226,7 +226,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870804Z"
+      "date_published": "2026-12-16T23:42:47.031348Z"
     },
     {
       "id": "https://ledgerspur.com/posts/va-loan-vs-conventional-mortgage-zero-down-payment-benefits-for-military-families.html",
@@ -239,7 +239,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870806Z"
+      "date_published": "2026-12-16T23:42:47.031351Z"
     },
     {
       "id": "https://ledgerspur.com/posts/irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week.html",
@@ -252,7 +252,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870807Z"
+      "date_published": "2026-12-16T23:42:47.031354Z"
     },
     {
       "id": "https://ledgerspur.com/posts/home-equity-loan-vs-heloc-how-to-tap-equity-without-sacrificing-a-3-mortgage-rate.html",
@@ -265,7 +265,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870809Z"
+      "date_published": "2026-12-16T23:42:47.031356Z"
     },
     {
       "id": "https://ledgerspur.com/posts/how-to-consolidate-25-000-in-credit-card-debt-with-a-single-low-apr-personal-loan.html",
@@ -278,7 +278,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870811Z"
+      "date_published": "2026-12-16T23:42:47.031359Z"
     },
     {
       "id": "https://ledgerspur.com/posts/credit-card-retention-offers-how-to-get-your-annual-fee-waived-or-offset-with-one-phone-call.html",
@@ -291,7 +291,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870812Z"
+      "date_published": "2026-12-16T23:42:47.031362Z"
     },
     {
       "id": "https://ledgerspur.com/posts/authorized-user-credit-card-strategy-how-to-boost-a-family-member-s-score-by-50-points.html",
@@ -304,7 +304,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870817Z"
+      "date_published": "2026-12-16T23:42:47.031368Z"
     },
     {
       "id": "https://ledgerspur.com/posts/best-2-flat-cash-back-credit-cards-maximize-every-purchase-with-zero-category-tracking.html",
@@ -317,7 +317,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870819Z"
+      "date_published": "2026-12-16T23:42:47.031370Z"
     },
     {
       "id": "https://ledgerspur.com/posts/how-many-credit-cards-should-you-have-the-optimal-number-for-maximum-fico-scoring.html",
@@ -330,7 +330,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870821Z"
+      "date_published": "2026-12-16T23:42:47.031373Z"
     },
     {
       "id": "https://ledgerspur.com/posts/best-credit-cards-for-750-fico-scores-elite-travel-perks-and-premium-cash-back.html",
@@ -343,7 +343,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870822Z"
+      "date_published": "2026-12-16T23:42:47.031375Z"
     },
     {
       "id": "https://ledgerspur.com/posts/chase-sapphire-preferred-vs-capital-one-venture-rewards-the-annual-fee-showdown.html",
@@ -356,7 +356,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870824Z"
+      "date_published": "2026-12-16T23:42:47.031378Z"
     },
     {
       "id": "https://ledgerspur.com/posts/treasurydirect-vs-brokerage-the-easiest-way-to-buy-4-week-us-treasury-bills-in-2026.html",
@@ -369,7 +369,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870826Z"
+      "date_published": "2026-12-16T23:42:47.031381Z"
     },
     {
       "id": "https://ledgerspur.com/posts/solo-401-k-vs-sep-ira-in-2026-which-retirement-plan-saves-self-employed-high-earners-more-money.html",
@@ -382,7 +382,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870828Z"
+      "date_published": "2026-12-16T23:42:47.031384Z"
     },
     {
       "id": "https://ledgerspur.com/posts/heloc-vs-home-equity-loan-in-2026-how-to-tap-equity-without-touching-your-low-fixed-mortgage-rate.html",
@@ -395,7 +395,7 @@
         "Finance",
         "LedgerSpur"
       ],
-      "date_published": "2026-12-16T21:37:28.870829Z"
+      "date_published": "2026-12-16T23:42:47.031396Z"
     }
   ]
 }
