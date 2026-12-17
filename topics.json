@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2209,7 +2209,7 @@
     "target_keyword": "best credit score monitoring apps privacy safe",
     "intent": "commercial",
     "affiliate_focus": "Experian CreditWorks, myFICO, Credit Karma",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 92,
     "mock_verdict": "APPROVED",
@@ -2219,7 +2219,12 @@
       "audit_timestamp": "2026-11-24T00:51:25.094065"
     },
     "mocked_at": "2026-11-24T00:51:25.094065",
-    "eligible_at": "2026-12-10T12:51:25.094065"
+    "eligible_at": "2026-12-10T12:51:25.094065",
+    "published_at": "2026-12-17T03:08:20.182221",
+    "url": "https://ledgerspur.com/posts/top-5-credit-score-monitoring-apps-that-won-t-sell-your-personal-data-2026-review.html",
+    "slug": "top-5-credit-score-monitoring-apps-that-won-t-sell-your-personal-data-2026-review",
+    "meta_description": "Protect your privacy with the top 5 credit score monitoring apps in 2026. Discover secure tools that track your credit without selling your data.",
+    "title": "Top 5 Credit Score Monitoring Apps That Won't Sell Your Personal Data (2026 Review)"
   },
   {
     "id": 87,
@@ -3032,5 +3037,29 @@
     },
     "mocked_at": "2026-12-16T21:37:00.782640",
     "eligible_at": "2026-12-18T21:37:00.782640"
+  },
+  {
+    "id": 120,
+    "topic": "Credit Card Grace Periods Explained: How to Avoid Paying $1 in Interest Ever (2026 Guide)",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "credit card grace periods explained: how to avoid ",
+    "intent": "commercial",
+    "affiliate_focus": "Discover, Chase, Citi",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-17T03:08:20.186388"
+    },
+    "mocked_at": "2026-12-17T03:08:20.186388",
+    "eligible_at": "2026-12-19T03:08:20.186388"
   }
 ]
