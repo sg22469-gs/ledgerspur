@@ -2127,27 +2127,6 @@
     "title": "Mega Backdoor Roth IRA Explained: How High Earners Save Up to $69,000 Completely Tax-Free"
   },
   {
-    "id": 999344,
-    "topic": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
-    "category": "Banking",
-    "tags": [
-      "Federal Reserve",
-      "Interest Rates",
-      "HYSA",
-      "Market Alert"
-    ],
-    "target_keyword": "federal reserve rate watch what today s treasury moves mean for your high yield savings",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-10T07:18:04.724707",
-    "url": "https://ledgerspur.com/posts/federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings.html",
-    "slug": "federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings",
-    "meta_description": "Discover how Federal Reserve rate moves and Treasury yield shifts impact your high-yield savings account. Learn what shifting Fed trends mean for you.",
-    "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
-    "is_trending": true
-  },
-  {
     "id": 79,
     "topic": "Target Date Funds vs S&P 500 Index Funds: Which Generates Superior 30-Year Returns?",
     "category": "Investing",
@@ -2515,5 +2494,26 @@
     "slug": "heloc-vs-home-equity-loan-vs-cash-out-refinance-which-home-equity-strategy-wins-in-2026",
     "meta_description": "HELOC vs. home equity loan vs. cash-out refinance: Which strategy wins in 2026? Compare interest rates, pros, and cons to maximize your home's equity.",
     "title": "HELOC vs Home Equity Loan vs Cash-Out Refinance: Which Home Equity Strategy Wins in 2026?"
+  },
+  {
+    "id": 999352,
+    "topic": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
+    "category": "Banking",
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "HYSA",
+      "Market Alert"
+    ],
+    "target_keyword": "federal reserve rate watch what today s treasury moves mean for your high yield savings",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-18T21:30:59.378347",
+    "url": "https://ledgerspur.com/posts/federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings.html",
+    "slug": "federal-reserve-rate-watch-what-today-s-treasury-moves-mean-for-your-high-yield-savings",
+    "meta_description": "Discover how the latest Federal Reserve policies and Treasury yield shifts impact your high-yield savings account interest rates and overall earnings.",
+    "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
+    "is_trending": true
   }
 ]
