@@ -2412,7 +2412,7 @@
     "target_keyword": "heloc vs home equity loan vs cash out refinance",
     "intent": "Commercial / Decision-Making",
     "affiliate_focus": "Home Equity Lenders & Mortgage Refinance Platforms (e.g., Figure, Spring EQ, Rocket Mortgage)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$85.00",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2422,7 +2422,12 @@
       "audit_timestamp": "2026-11-27T04:54:29.765525"
     },
     "mocked_at": "2026-11-27T04:54:29.765525",
-    "eligible_at": "2026-11-29T04:54:29.765525"
+    "eligible_at": "2026-11-29T04:54:29.765525",
+    "published_at": "2026-12-18T18:03:00.921388",
+    "url": "https://ledgerspur.com/posts/heloc-vs-home-equity-loan-vs-cash-out-refinance-which-home-equity-strategy-wins-in-2026.html",
+    "slug": "heloc-vs-home-equity-loan-vs-cash-out-refinance-which-home-equity-strategy-wins-in-2026",
+    "meta_description": "HELOC vs. home equity loan vs. cash-out refinance: Which strategy wins in 2026? Compare interest rates, pros, and cons to maximize your home's equity.",
+    "title": "HELOC vs Home Equity Loan vs Cash-Out Refinance: Which Home Equity Strategy Wins in 2026?"
   },
   {
     "id": 94,
@@ -3119,5 +3124,29 @@
     },
     "mocked_at": "2026-12-18T02:21:06.413185",
     "eligible_at": "2026-12-20T02:21:06.413185"
+  },
+  {
+    "id": 123,
+    "topic": "Amex Platinum vs Chase Sapphire Reserve (2026 Review): Which Premium Travel Card Is Worth the Annual Fee?",
+    "category": "Reviews",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "amex platinum vs chase sapphire reserve 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Premium Travel Credit Card Affiliate Networks (CardRatings / FlexOffers)",
+    "status": "pending",
+    "projected_rpm": "$75 - $120",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-18T18:03:00.929037"
+    },
+    "mocked_at": "2026-12-18T18:03:00.929037",
+    "eligible_at": "2026-12-20T18:03:00.929037"
   }
 ]
