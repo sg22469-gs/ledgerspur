@@ -2515,5 +2515,34 @@
     "meta_description": "Discover how the latest Federal Reserve policies and Treasury yield shifts impact your high-yield savings account interest rates and overall earnings.",
     "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
     "is_trending": true
+  },
+  {
+    "id": 94,
+    "topic": "Robinhood Gold Review 2026: Is the 3% IRA Match, High APY & Low Margin Rate Worth the Annual Fee?",
+    "category": "Reviews",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "robinhood gold review 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "Robinhood Gold Accounts & Brokerage Promotions",
+    "status": "published",
+    "projected_rpm": "$68.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-11-27T21:52:26.266946"
+    },
+    "mocked_at": "2026-11-27T21:52:26.266946",
+    "eligible_at": "2026-11-29T21:52:26.266946",
+    "published_at": "2026-12-19T02:14:24.436052",
+    "url": "https://ledgerspur.com/posts/robinhood-gold-review-2026-is-the-3-ira-match-high-apy-low-margin-rate-worth-the-annual-fee.html",
+    "slug": "robinhood-gold-review-2026-is-the-3-ira-match-high-apy-low-margin-rate-worth-the-annual-fee",
+    "meta_description": "Discover if Robinhood Gold is worth it in 2026. Compare the 3% IRA match, high cash APY, and low margin rates against the cost of the annual fee.",
+    "title": "Robinhood Gold Review 2026: Is the 3% IRA Match, High APY & Low Margin Rate Worth the Annual Fee?"
   }
 ]
