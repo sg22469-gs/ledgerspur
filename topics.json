@@ -2499,7 +2499,7 @@
     "target_keyword": "best 0 apr balance transfer cards 2026",
     "intent": "Transactional / Commercial Intent",
     "affiliate_focus": "0% APR balance transfer credit card affiliate offers (Citi Simplicity, Wells Fargo Reflect, BankAmericard)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$75.00 - $110.00",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2509,7 +2509,12 @@
       "audit_timestamp": "2026-11-28T20:53:03.413275"
     },
     "mocked_at": "2026-11-28T20:53:03.413275",
-    "eligible_at": "2026-11-30T20:53:03.413275"
+    "eligible_at": "2026-11-30T20:53:03.413275",
+    "published_at": "2026-12-20T01:49:11.874648",
+    "url": "https://ledgerspur.com/posts/best-0-apr-balance-transfer-credit-cards-of-2026-stop-paying-interest-for-up-to-21-months.html",
+    "slug": "best-0-apr-balance-transfer-credit-cards-of-2026-stop-paying-interest-for-up-to-21-months",
+    "meta_description": "Compare the top 0% APR balance transfer credit cards of 2026. Stop paying interest for up to 21 months and save money while paying off your debt fast.",
+    "title": "Best 0% APR Balance Transfer Credit Cards of 2026: Stop Paying Interest for Up to 21 Months"
   },
   {
     "id": 97,
@@ -3206,5 +3211,29 @@
     },
     "mocked_at": "2026-12-19T17:32:20.999617",
     "eligible_at": "2026-12-21T17:32:20.999617"
+  },
+  {
+    "id": 126,
+    "topic": "HELOC vs. Home Equity Loan vs. Cash-Out Refinance: Best Way to Access Home Equity in 2026",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "heloc vs home equity loan 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "Home Equity Lenders & Mortgage Brokers (Figure, Spring EQ, Rocket Mortgage)",
+    "status": "pending",
+    "projected_rpm": "$75 - $110",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-20T01:49:11.881728"
+    },
+    "mocked_at": "2026-12-20T01:49:11.881728",
+    "eligible_at": "2026-12-22T01:49:11.881728"
   }
 ]
