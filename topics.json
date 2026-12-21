@@ -2557,7 +2557,7 @@
     "target_keyword": "best personal loans for debt consolidation no origination fee",
     "intent": "Commercial / Transactional",
     "affiliate_focus": "Personal Loan Lenders & Aggregators (SoFi, LightStream, Marcus, Discover)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$85 - $130",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2567,7 +2567,12 @@
       "audit_timestamp": "2026-11-29T21:15:12.616952"
     },
     "mocked_at": "2026-11-29T21:15:12.616952",
-    "eligible_at": "2026-12-01T21:15:12.616952"
+    "eligible_at": "2026-12-01T21:15:12.616952",
+    "published_at": "2026-12-21T01:56:39.300229",
+    "url": "https://ledgerspur.com/posts/best-personal-loans-for-debt-consolidation-2026-top-5-lenders-with-no-origination-fees.html",
+    "slug": "best-personal-loans-for-debt-consolidation-2026-top-5-lenders-with-no-origination-fees",
+    "meta_description": "Simplify your payments in 2026. Discover the top 5 US personal loans for debt consolidation with no origination fees. Compare low rates and save today.",
+    "title": "Best Personal Loans for Debt Consolidation (2026): Top 5 Lenders with No Origination Fees"
   },
   {
     "id": 99,
@@ -3264,5 +3269,29 @@
     },
     "mocked_at": "2026-12-20T17:42:46.854274",
     "eligible_at": "2026-12-22T17:42:46.854274"
+  },
+  {
+    "id": 128,
+    "topic": "Home Equity Loan vs HELOC: How to Cash Out Equity Without Losing a 3% Mortgage (2026 Guide)",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "home equity loan vs heloc: how to cash out equity ",
+    "intent": "commercial",
+    "affiliate_focus": "Figure, LendingTree, Rocket Mortgage",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-21T01:56:39.306598"
+    },
+    "mocked_at": "2026-12-21T01:56:39.306598",
+    "eligible_at": "2026-12-23T01:56:39.306598"
   }
 ]
