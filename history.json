@@ -1866,27 +1866,6 @@
     "title": "Home Equity Loan vs HELOC: How to Tap Equity Without Sacrificing a 3% Mortgage Rate"
   },
   {
-    "id": 999339,
-    "topic": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
-    "category": "Investing",
-    "tags": [
-      "IRS Limits",
-      "401k",
-      "Roth IRA",
-      "Tax Planning"
-    ],
-    "target_keyword": "irs tax bracket contribution changes the 2026 limits you must know this week",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-05T00:28:28.841205",
-    "url": "https://ledgerspur.com/posts/irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week.html",
-    "slug": "irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week",
-    "meta_description": "Discover the 2026 IRS tax bracket and contribution limit changes. Learn how these new updates impact your retirement savings and overall tax strategy.",
-    "title": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
-    "is_trending": true
-  },
-  {
     "id": 71,
     "topic": "VA Loan vs Conventional Mortgage: Zero Down Payment Benefits for Military Families",
     "category": "Loans",
@@ -2689,5 +2668,26 @@
     "slug": "best-student-loan-refinancing-companies-of-2026-cut-your-rates-post-federal-interest-adjustments",
     "meta_description": "Lower your interest rates with the top student loan refinancing companies of 2026. Take advantage of post-federal rate cuts and save money now.",
     "title": "Best Student Loan Refinancing Companies of 2026: Cut Your Rates Post-Federal Interest Adjustments"
+  },
+  {
+    "id": 999355,
+    "topic": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
+    "category": "Investing",
+    "tags": [
+      "IRS Limits",
+      "401k",
+      "Roth IRA",
+      "Tax Planning"
+    ],
+    "target_keyword": "irs tax bracket contribution changes the 2026 limits you must know this week",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-21T23:58:26.893610",
+    "url": "https://ledgerspur.com/posts/irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week.html",
+    "slug": "irs-tax-bracket-contribution-changes-the-2026-limits-you-must-know-this-week",
+    "meta_description": "Discover the 2026 IRS tax brackets and contribution limits. Learn how upcoming US tax inflation adjustments impact your income and retirement savings.",
+    "title": "IRS Tax Bracket & Contribution Changes: The 2026 Limits You Must Know This Week",
+    "is_trending": true
   }
 ]
