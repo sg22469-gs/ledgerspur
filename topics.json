@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2615,7 +2615,7 @@
     "target_keyword": "capital one venture x vs chase sapphire reserve",
     "intent": "Commercial",
     "affiliate_focus": "Premium Travel Credit Card Affiliate Commissions",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$75.00",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2625,7 +2625,12 @@
       "audit_timestamp": "2026-12-01T03:43:44.279888"
     },
     "mocked_at": "2026-12-01T03:43:44.279888",
-    "eligible_at": "2026-12-03T03:43:44.279888"
+    "eligible_at": "2026-12-03T03:43:44.279888",
+    "published_at": "2026-12-22T03:54:13.901262",
+    "url": "https://ledgerspur.com/posts/capital-one-venture-x-vs-chase-sapphire-reserve-ultimate-premium-travel-card-showdown-2026-review.html",
+    "slug": "capital-one-venture-x-vs-chase-sapphire-reserve-ultimate-premium-travel-card-showdown-2026-review",
+    "meta_description": "Choosing between Capital One Venture X and Chase Sapphire Reserve? Our 2026 breakdown compares travel perks, rewards rates, and fees to find your best fit.",
+    "title": "capital one venture x vs chase sapphire reserve: ultimate premium travel card showdown (2026 review)"
   },
   {
     "id": 101,
@@ -3322,5 +3327,29 @@
     },
     "mocked_at": "2026-12-21T21:34:34.122015",
     "eligible_at": "2026-12-23T21:34:34.122015"
+  },
+  {
+    "id": 130,
+    "topic": "Best Checking Accounts with Sign-Up Bonuses ($200 to $400 Cash Back in 2026) (2026 Guide)",
+    "category": "Banking",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best checking accounts with sign-up bonuses ($200 ",
+    "intent": "commercial",
+    "affiliate_focus": "Chase Total Checking, Wells Fargo, SoFi",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-22T03:54:13.911555"
+    },
+    "mocked_at": "2026-12-22T03:54:13.911555",
+    "eligible_at": "2026-12-24T03:54:13.911555"
   }
 ]
