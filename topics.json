@@ -2673,7 +2673,7 @@
     "target_keyword": "how to consolidate $25,000 in credit card debt wit",
     "intent": "commercial",
     "affiliate_focus": "Upstart, Upgrade, Best Egg",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2683,7 +2683,12 @@
       "audit_timestamp": "2026-12-03T15:44:57.159415"
     },
     "mocked_at": "2026-12-03T15:44:57.159415",
-    "eligible_at": "2026-12-05T15:44:57.159415"
+    "eligible_at": "2026-12-05T15:44:57.159415",
+    "published_at": "2026-12-23T03:13:29.791398",
+    "url": "https://ledgerspur.com/posts/how-to-consolidate-25-000-in-credit-card-debt-with-a-single-low-apr-loan-2026-guide.html",
+    "slug": "how-to-consolidate-25-000-in-credit-card-debt-with-a-single-low-apr-loan-2026-guide",
+    "meta_description": "Learn how to consolidate $25,000 in credit card debt with a single low-APR loan. Lower your monthly payments and save on interest with our 2026 guide.",
+    "title": "How to Consolidate $25,000 in Credit Card Debt with a Single Low-APR Loan (2026 Guide)"
   },
   {
     "id": 103,
@@ -3380,5 +3385,29 @@
     },
     "mocked_at": "2026-12-22T19:53:22.771414",
     "eligible_at": "2026-12-24T19:53:22.771414"
+  },
+  {
+    "id": 132,
+    "topic": "The 50/30/20 Budget Rule: Complete Spreadsheet Template for Young Professionals (2026 Guide)",
+    "category": "Reviews",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "the 50/30/20 budget rule: complete spreadsheet tem",
+    "intent": "commercial",
+    "affiliate_focus": "YNAB, Monarch Money, Copilot",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-23T03:13:29.798968"
+    },
+    "mocked_at": "2026-12-23T03:13:29.798968",
+    "eligible_at": "2026-12-25T03:13:29.798968"
   }
 ]
