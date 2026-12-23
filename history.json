@@ -2256,27 +2256,6 @@
     "title": "Best High-Yield Savings Accounts for Freelancers & 1099 Contractors: Quarterly Tax Reserves"
   },
   {
-    "id": 999349,
-    "topic": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
-    "category": "Banking",
-    "tags": [
-      "CD Rates",
-      "Banking Alert",
-      "Fixed Income",
-      "Best Rates"
-    ],
-    "target_keyword": "breaking top us banks adjust cd rates lock in 4 8 before next fed meeting",
-    "intent": "trending",
-    "affiliate_focus": "Top US Providers",
-    "status": "published",
-    "published_at": "2026-12-15T13:38:49.061958",
-    "url": "https://ledgerspur.com/posts/breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting.html",
-    "slug": "breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting",
-    "meta_description": "Top US banks are adjusting CD rates. Lock in guaranteed returns of 4.8% APY or higher before the next Fed meeting. Compare the best CD deals today.",
-    "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
-    "is_trending": true
-  },
-  {
     "id": 84,
     "topic": "Betterment Cash Reserve vs Wealthfront Cash Account: The Battle of Fintech HYSA Accounts",
     "category": "Reviews",
@@ -2805,5 +2784,26 @@
     "slug": "best-auto-loan-refinance-lenders-of-2026-slash-your-monthly-payment-and-interest-rate",
     "meta_description": "Discover the best auto loan refinance lenders of 2026. Compare top interest rates, slash your monthly car payments, and save big on your car loan now.",
     "title": "Best Auto Loan Refinance Lenders of 2026: Slash Your Monthly Payment and Interest Rate"
+  },
+  {
+    "id": 999357,
+    "topic": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
+    "category": "Banking",
+    "tags": [
+      "CD Rates",
+      "Banking Alert",
+      "Fixed Income",
+      "Best Rates"
+    ],
+    "target_keyword": "breaking top us banks adjust cd rates lock in 4 8 before next fed meeting",
+    "intent": "trending",
+    "affiliate_focus": "Top US Providers",
+    "status": "published",
+    "published_at": "2026-12-23T22:30:07.245888",
+    "url": "https://ledgerspur.com/posts/breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting.html",
+    "slug": "breaking-top-us-banks-adjust-cd-rates-lock-in-4-8-before-next-fed-meeting",
+    "meta_description": "Top US banks adjust CD rates ahead of the next Fed meeting. Lock in 4.8%+ APY before rates drop. Compare the best high-yield CD offers available now.",
+    "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
+    "is_trending": true
   }
 ]
