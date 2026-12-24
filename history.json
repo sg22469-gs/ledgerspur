@@ -2805,5 +2805,34 @@
     "meta_description": "Top US banks adjust CD rates ahead of the next Fed meeting. Lock in 4.8%+ APY before rates drop. Compare the best high-yield CD offers available now.",
     "title": "Breaking: Top US Banks Adjust CD Rates — Lock In 4.8%+ Before Next Fed Meeting",
     "is_trending": true
+  },
+  {
+    "id": 104,
+    "topic": "Best Auto Loan Refinancing Companies of 2026: How to Lower Your Car Payment After Rate Cuts",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best auto loan refinancing companies 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Auto Refinance Lenders & Aggregators (e.g., RateGenius, AutoPay, LightStream, Gravity Lending)",
+    "status": "published",
+    "projected_rpm": "$70 - $115",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-04T21:26:16.002014"
+    },
+    "mocked_at": "2026-12-04T21:26:16.002014",
+    "eligible_at": "2026-12-06T21:26:16.002014",
+    "published_at": "2026-12-24T03:05:17.190805",
+    "url": "https://ledgerspur.com/posts/best-auto-loan-refinancing-companies-of-2026-how-to-lower-your-car-payment-after-rate-cuts.html",
+    "slug": "best-auto-loan-refinancing-companies-of-2026-how-to-lower-your-car-payment-after-rate-cuts",
+    "meta_description": "Discover the best auto loan refinancing companies of 2026. Take advantage of recent rate cuts to lower your car payment and cut interest costs today.",
+    "title": "Best Auto Loan Refinancing Companies of 2026: How to Lower Your Car Payment After Rate Cuts"
   }
 ]

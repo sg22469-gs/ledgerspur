@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2731,7 +2731,7 @@
     "target_keyword": "best auto loan refinancing companies 2026",
     "intent": "Commercial / Transactional",
     "affiliate_focus": "Auto Refinance Lenders & Aggregators (e.g., RateGenius, AutoPay, LightStream, Gravity Lending)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$70 - $115",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2741,7 +2741,12 @@
       "audit_timestamp": "2026-12-04T21:26:16.002014"
     },
     "mocked_at": "2026-12-04T21:26:16.002014",
-    "eligible_at": "2026-12-06T21:26:16.002014"
+    "eligible_at": "2026-12-06T21:26:16.002014",
+    "published_at": "2026-12-24T03:05:17.190805",
+    "url": "https://ledgerspur.com/posts/best-auto-loan-refinancing-companies-of-2026-how-to-lower-your-car-payment-after-rate-cuts.html",
+    "slug": "best-auto-loan-refinancing-companies-of-2026-how-to-lower-your-car-payment-after-rate-cuts",
+    "meta_description": "Discover the best auto loan refinancing companies of 2026. Take advantage of recent rate cuts to lower your car payment and cut interest costs today.",
+    "title": "Best Auto Loan Refinancing Companies of 2026: How to Lower Your Car Payment After Rate Cuts"
   },
   {
     "id": 105,
@@ -3438,5 +3443,29 @@
     },
     "mocked_at": "2026-12-23T19:33:46.145771",
     "eligible_at": "2026-12-25T19:33:46.145771"
+  },
+  {
+    "id": 134,
+    "topic": "Best Personal Loans for Home Improvement in 2026: Finance Remodels Without Equity",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best personal loans for home improvement 2026",
+    "intent": "Transactional / Commercial",
+    "affiliate_focus": "Unsecured Personal Loans (SoFi, LightStream, Marcus, Upgrade)",
+    "status": "pending",
+    "projected_rpm": "$85 - $110",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-24T03:05:17.198321"
+    },
+    "mocked_at": "2026-12-24T03:05:17.198321",
+    "eligible_at": "2026-12-26T03:05:17.198321"
   }
 ]
