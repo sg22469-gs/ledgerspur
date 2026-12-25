@@ -2789,7 +2789,7 @@
     "target_keyword": "best business credit cards for new llc 2026",
     "intent": "Transactional / Commercial",
     "affiliate_focus": "Business Credit Cards (Chase Ink Business Cash, Amex Business Gold, Capital One Spark)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$95.00",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2799,7 +2799,12 @@
       "audit_timestamp": "2026-12-05T21:13:36.811479"
     },
     "mocked_at": "2026-12-05T21:13:36.811479",
-    "eligible_at": "2026-12-07T21:13:36.811479"
+    "eligible_at": "2026-12-07T21:13:36.811479",
+    "published_at": "2026-12-25T02:59:05.984654",
+    "url": "https://ledgerspur.com/posts/best-business-credit-cards-for-new-llcs-sole-proprietors-in-2026-top-cards-with-high-limits-and-zero-revenue-required.html",
+    "slug": "best-business-credit-cards-for-new-llcs-sole-proprietors-in-2026-top-cards-with-high-limits-and-zero-revenue-required",
+    "meta_description": "Compare 2026's top business credit cards for new LLCs and sole proprietors. Discover high-limit cards with zero revenue required to get approved fast.",
+    "title": "best business credit cards for new llcs & sole proprietors in 2026: top cards with high limits and zero revenue required"
   },
   {
     "id": 107,
@@ -3496,5 +3501,29 @@
     },
     "mocked_at": "2026-12-24T19:28:48.171611",
     "eligible_at": "2026-12-26T19:28:48.171611"
+  },
+  {
+    "id": 136,
+    "topic": "Best Personal Loans for Debt Consolidation in 2026: Compare Top Low-Interest Lenders",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best personal loans for debt consolidation 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "SoFi, LightStream, Marcus, Upgrade, and Best Egg personal loan affiliate programs",
+    "status": "pending",
+    "projected_rpm": "$95 - $140",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-25T02:59:05.990775"
+    },
+    "mocked_at": "2026-12-25T02:59:05.990775",
+    "eligible_at": "2026-12-27T02:59:05.990775"
   }
 ]
