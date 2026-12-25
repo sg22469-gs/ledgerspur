@@ -2818,7 +2818,7 @@
     "target_keyword": "best personal loans for debt consolidation 2026",
     "intent": "Commercial / Transactional",
     "affiliate_focus": "SoFi Personal Loans, LightStream, Marcus by Goldman Sachs",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$72.50",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2828,7 +2828,12 @@
       "audit_timestamp": "2026-12-06T03:45:38.937068"
     },
     "mocked_at": "2026-12-06T03:45:38.937068",
-    "eligible_at": "2026-12-08T03:45:38.937068"
+    "eligible_at": "2026-12-08T03:45:38.937068",
+    "published_at": "2026-12-25T19:18:28.686950",
+    "url": "https://ledgerspur.com/posts/best-personal-loans-for-debt-consolidation-700-credit-score-rates-terms-and-zero-fee-lenders-in-2026.html",
+    "slug": "best-personal-loans-for-debt-consolidation-700-credit-score-rates-terms-and-zero-fee-lenders-in-2026",
+    "meta_description": "Need to consolidate debt with a 700+ credit score? Compare the best 2026 personal loans featuring low rates, flexible terms, and zero-fee lender options.",
+    "title": "Best Personal Loans for Debt Consolidation (700+ Credit Score): Rates, Terms, and Zero-Fee Lenders in 2026"
   },
   {
     "id": 108,
@@ -3525,5 +3530,29 @@
     },
     "mocked_at": "2026-12-25T02:59:05.990775",
     "eligible_at": "2026-12-27T02:59:05.990775"
+  },
+  {
+    "id": 137,
+    "topic": "Best High-Yield Savings Accounts (HYSA) of 2026: Top APYs & No-Fee Banks for Your Emergency Fund",
+    "category": "Banking",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best high yield savings accounts 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "HYSA & High-Yield Checking Lead Gen (SoFi, Marcus, Wealthfront, Capital One)",
+    "status": "pending",
+    "projected_rpm": "$75.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-25T19:18:28.694038"
+    },
+    "mocked_at": "2026-12-25T19:18:28.694038",
+    "eligible_at": "2026-12-27T19:18:28.694038"
   }
 ]
