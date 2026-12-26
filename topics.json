@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -2847,7 +2847,7 @@
     "target_keyword": "roth 401(k) vs traditional 401(k): which makes you",
     "intent": "commercial",
     "affiliate_focus": "Empower, Vanguard",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2857,7 +2857,12 @@
       "audit_timestamp": "2026-12-06T21:10:22.565231"
     },
     "mocked_at": "2026-12-06T21:10:22.565231",
-    "eligible_at": "2026-12-08T21:10:22.565231"
+    "eligible_at": "2026-12-08T21:10:22.565231",
+    "published_at": "2026-12-26T02:53:43.823645",
+    "url": "https://ledgerspur.com/posts/roth-401-k-vs-traditional-401-k-which-makes-you-wealthier-in-retirement-2026-guide.html",
+    "slug": "roth-401-k-vs-traditional-401-k-which-makes-you-wealthier-in-retirement-2026-guide",
+    "meta_description": "Deciding between a Roth 401(k) and Traditional 401(k)? Discover which option builds more retirement wealth with our updated 2026 tax strategy guide.",
+    "title": "Roth 401(k) vs Traditional 401(k): Which Makes You Wealthier in Retirement? (2026 Guide)"
   },
   {
     "id": 109,
@@ -3554,5 +3559,29 @@
     },
     "mocked_at": "2026-12-25T19:18:28.694038",
     "eligible_at": "2026-12-27T19:18:28.694038"
+  },
+  {
+    "id": 138,
+    "topic": "Amex Platinum vs. Chase Sapphire Reserve vs. Capital One Venture X: Premium Travel Card Showdown (2026 Guide)",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "amex platinum vs chase sapphire reserve 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Premium Travel Credit Cards (Amex, Chase, Capital One Affiliate Partnerships)",
+    "status": "pending",
+    "projected_rpm": "$75 - $110",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-26T02:53:43.829172"
+    },
+    "mocked_at": "2026-12-26T02:53:43.829172",
+    "eligible_at": "2026-12-28T02:53:43.829172"
   }
 ]
