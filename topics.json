@@ -2876,7 +2876,7 @@
     "target_keyword": "wealthfront vs betterment tax loss harvesting 2026",
     "intent": "Commercial / Decision-stage",
     "affiliate_focus": "Wealthfront, Betterment, M1 Finance robo-advisor affiliate programs",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$85 - $130",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2886,7 +2886,12 @@
       "audit_timestamp": "2026-12-07T04:11:04.355082"
     },
     "mocked_at": "2026-12-07T04:11:04.355082",
-    "eligible_at": "2026-12-09T04:11:04.355082"
+    "eligible_at": "2026-12-09T04:11:04.355082",
+    "published_at": "2026-12-26T17:58:38.933113",
+    "url": "https://ledgerspur.com/posts/wealthfront-vs-betterment-2026-review-which-robo-advisor-maximizes-tax-loss-harvesting.html",
+    "slug": "wealthfront-vs-betterment-2026-review-which-robo-advisor-maximizes-tax-loss-harvesting",
+    "meta_description": "Wealthfront vs Betterment (2026): Compare tax-loss harvesting, fees, and features to see which top robo-advisor maximizes your investment returns.",
+    "title": "Wealthfront vs Betterment (2026 Review): Which Robo-Advisor Maximizes Tax-Loss Harvesting?"
   },
   {
     "id": 110,
@@ -3583,5 +3588,29 @@
     },
     "mocked_at": "2026-12-26T02:53:43.829172",
     "eligible_at": "2026-12-28T02:53:43.829172"
+  },
+  {
+    "id": 139,
+    "topic": "Best Student Loan Refinance Lenders of 2026: Slash Your APR and Monthly Payment",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best student loan refinance rates 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "Student Loan Refinancing Platforms (SoFi, Earnest, Laurel Road, College Ave)",
+    "status": "pending",
+    "projected_rpm": "$95.00 - $150.00",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-26T17:58:38.939617"
+    },
+    "mocked_at": "2026-12-26T17:58:38.939617",
+    "eligible_at": "2026-12-28T17:58:38.939617"
   }
 ]
