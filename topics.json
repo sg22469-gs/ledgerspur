@@ -2934,7 +2934,7 @@
     "target_keyword": "best personal loans for excellent credit 2026",
     "intent": "Commercial / Transactional",
     "affiliate_focus": "LightStream, SoFi Personal Loans, Marcus by Goldman Sachs, Discover Financial Services",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$115.00",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2944,7 +2944,12 @@
       "audit_timestamp": "2026-12-08T23:58:47.174366"
     },
     "mocked_at": "2026-12-08T23:58:47.174366",
-    "eligible_at": "2026-12-10T23:58:47.174366"
+    "eligible_at": "2026-12-10T23:58:47.174366",
+    "published_at": "2026-12-27T18:26:01.507132",
+    "url": "https://ledgerspur.com/posts/best-personal-loans-for-excellent-credit-in-2026-lowest-aprs-zero-origination-fees.html",
+    "slug": "best-personal-loans-for-excellent-credit-in-2026-lowest-aprs-zero-origination-fees",
+    "meta_description": "Discover the best personal loans for excellent credit in 2026. Compare top lenders offering the lowest APRs, zero origination fees, and fast approval.",
+    "title": "Best Personal Loans for Excellent Credit in 2026: Lowest APRs & Zero Origination Fees"
   },
   {
     "id": 112,
@@ -3641,5 +3646,29 @@
     },
     "mocked_at": "2026-12-27T02:24:00.493111",
     "eligible_at": "2026-12-29T02:24:00.493111"
+  },
+  {
+    "id": 141,
+    "topic": "Best High-Yield Savings Account Cash Bonuses of 2026: Earn Up to $1,000 in Free Cash",
+    "category": "Banking",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best bank bonuses 2026 high yield savings",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "High-Yield Savings Accounts & Bank Signup Bonuses (SoFi, Discover, Capital One, Marcus)",
+    "status": "pending",
+    "projected_rpm": "$75 - $115",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-27T18:26:01.513801"
+    },
+    "mocked_at": "2026-12-27T18:26:01.513801",
+    "eligible_at": "2026-12-29T18:26:01.513801"
   }
 ]
