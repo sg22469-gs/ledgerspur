@@ -2963,7 +2963,7 @@
     "target_keyword": "betterment vs wealthfront 2026",
     "intent": "Commercial",
     "affiliate_focus": "Robo-Advisors & Automated Investment Platforms",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$75 - $110",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -2973,7 +2973,12 @@
       "audit_timestamp": "2026-12-10T04:00:59.148849"
     },
     "mocked_at": "2026-12-10T04:00:59.148849",
-    "eligible_at": "2026-12-12T04:00:59.148849"
+    "eligible_at": "2026-12-12T04:00:59.148849",
+    "published_at": "2026-12-28T02:45:06.671647",
+    "url": "https://ledgerspur.com/posts/betterment-vs-wealthfront-in-2026-which-robo-advisor-offers-better-tax-loss-harvesting-and-lower-fees.html",
+    "slug": "betterment-vs-wealthfront-in-2026-which-robo-advisor-offers-better-tax-loss-harvesting-and-lower-fees",
+    "meta_description": "Betterment vs. Wealthfront in 2026: Compare features, tax-loss harvesting, and fees to choose the best robo-advisor for your long-term investment goals.",
+    "title": "betterment vs wealthfront in 2026: which robo-advisor offers better tax-loss harvesting and lower fees?"
   },
   {
     "id": 113,
@@ -3670,5 +3675,29 @@
     },
     "mocked_at": "2026-12-27T18:26:01.513801",
     "eligible_at": "2026-12-29T18:26:01.513801"
+  },
+  {
+    "id": 142,
+    "topic": "Chase Sapphire Preferred vs Capital One Venture Rewards: $95 Fee Faceoff (2026 Guide)",
+    "category": "Credit Cards",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "chase sapphire preferred vs capital one venture re",
+    "intent": "commercial",
+    "affiliate_focus": "Chase, Capital One",
+    "status": "pending",
+    "projected_rpm": "$45 - $65/1000 views",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-28T02:45:06.678298"
+    },
+    "mocked_at": "2026-12-28T02:45:06.678298",
+    "eligible_at": "2026-12-30T02:45:06.678298"
   }
 ]
