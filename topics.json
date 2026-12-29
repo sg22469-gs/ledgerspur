@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-18T21:13:56.057463",
     "url": "https://ledgerspur.com/posts/high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start.html",
     "slug": "high-yield-custodial-accounts-for-kids-teens-give-your-child-a-100k-head-start",
-    "meta_description": "Grow your child’s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
+    "meta_description": "Grow your child\u2019s wealth with high-yield custodial accounts. Start investing early to give your kids and teens a $100k head start toward future success.",
     "title": "High-Yield Custodial Accounts for Kids & Teens: Give Your Child a $100k Head Start"
   },
   {
@@ -3021,7 +3021,7 @@
     "target_keyword": "best 0 apr balance transfer credit cards 2026",
     "intent": "Transactional / Commercial",
     "affiliate_focus": "Balance Transfer Credit Cards (Citi, Wells Fargo, Chase, Discover)",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$85 - $130",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -3031,7 +3031,12 @@
       "audit_timestamp": "2026-12-12T06:26:59.272839"
     },
     "mocked_at": "2026-12-12T06:26:59.272839",
-    "eligible_at": "2026-12-14T06:26:59.272839"
+    "eligible_at": "2026-12-14T06:26:59.272839",
+    "published_at": "2026-12-29T20:42:04.318728",
+    "url": "https://ledgerspur.com/posts/best-0-apr-balance-transfer-credit-cards-of-2026-how-to-stop-paying-interest-for-up-to-21-months.html",
+    "slug": "best-0-apr-balance-transfer-credit-cards-of-2026-how-to-stop-paying-interest-for-up-to-21-months",
+    "meta_description": "Discover the best 0% APR balance transfer credit cards of 2026. Stop paying high interest and eliminate your debt with 0% APR for up to 21 months now.",
+    "title": "Best 0% APR Balance Transfer Credit Cards of 2026: How to Stop Paying Interest for Up to 21 Months"
   },
   {
     "id": 115,
@@ -3728,5 +3733,29 @@
     },
     "mocked_at": "2026-12-28T23:18:41.767626",
     "eligible_at": "2026-12-30T23:18:41.767626"
+  },
+  {
+    "id": 144,
+    "topic": "Best Home Equity Line of Credit (HELOC) Lenders of 2026: Compare Top Rates & Zero Closing Cost Options",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "best heloc lenders 2026",
+    "intent": "Commercial",
+    "affiliate_focus": "HELOC Lenders (Figure, Spring EQ, Hitch, Bank of America)",
+    "status": "pending",
+    "projected_rpm": "$68.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-29T20:42:04.325500"
+    },
+    "mocked_at": "2026-12-29T20:42:04.325500",
+    "eligible_at": "2026-12-31T20:42:04.325500"
   }
 ]
