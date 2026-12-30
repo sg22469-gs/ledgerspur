@@ -3050,7 +3050,7 @@
     "target_keyword": "best savings accounts for freelancers & 1099 contr",
     "intent": "commercial",
     "affiliate_focus": "Found, Lili, Novo, SoFi",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$45 - $65/1000 views",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -3060,7 +3060,12 @@
       "audit_timestamp": "2026-12-13T05:07:40.606804"
     },
     "mocked_at": "2026-12-13T05:07:40.606804",
-    "eligible_at": "2026-12-15T05:07:40.606804"
+    "eligible_at": "2026-12-15T05:07:40.606804",
+    "published_at": "2026-12-30T03:22:44.839173",
+    "url": "https://ledgerspur.com/posts/best-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves-2026-guide.html",
+    "slug": "best-savings-accounts-for-freelancers-1099-contractors-quarterly-tax-reserves-2026-guide",
+    "meta_description": "Discover top-rated high-yield savings accounts for freelancers and 1099 contractors. Easily set aside quarterly tax reserves and earn max APY in 2026.",
+    "title": "Best Savings Accounts for Freelancers & 1099 Contractors: Quarterly Tax Reserves (2026 Guide)"
   },
   {
     "id": 116,
@@ -3757,5 +3762,29 @@
     },
     "mocked_at": "2026-12-29T20:42:04.325500",
     "eligible_at": "2026-12-31T20:42:04.325500"
+  },
+  {
+    "id": 145,
+    "topic": "How to Execute a Mega Backdoor Roth IRA in 2026: Turn After-Tax 401(k) Contributions into Tax-Free Wealth",
+    "category": "Investing",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "mega backdoor roth ira 2026 guide",
+    "intent": "Informational / Commercial",
+    "affiliate_focus": "401(k) Rollover Platforms & Wealth Management Services (Capitalize, Empower, Fidelity)",
+    "status": "pending",
+    "projected_rpm": "$85 - $115",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-30T03:22:44.845732"
+    },
+    "mocked_at": "2026-12-30T03:22:44.845732",
+    "eligible_at": "2027-01-01T03:22:44.845732"
   }
 ]
