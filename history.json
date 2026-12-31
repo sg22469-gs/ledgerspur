@@ -3153,5 +3153,34 @@
     "meta_description": "Explore how Federal Reserve policy and Treasury moves impact your high-yield savings APY. Learn what the latest rate changes mean for your cash today.",
     "title": "Federal Reserve Rate Watch: What Today's Treasury Moves Mean for Your High-Yield Savings",
     "is_trending": true
+  },
+  {
+    "id": 116,
+    "topic": "DSCR Loans for Real Estate Investors (2026): How to Finance Rental Properties Without Tax Returns or Income Verification",
+    "category": "Loans",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "dscr loans real estate investors 2026",
+    "intent": "Transactional / Commercial",
+    "affiliate_focus": "DSCR Mortgage Lenders & Investor Financing Networks (Kiavi, Griffin Funding, Visio Financial)",
+    "status": "published",
+    "projected_rpm": "$78.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-14T04:16:35.774050"
+    },
+    "mocked_at": "2026-12-14T04:16:35.774050",
+    "eligible_at": "2026-12-16T04:16:35.774050",
+    "published_at": "2026-12-31T03:31:15.778191",
+    "url": "https://ledgerspur.com/posts/dscr-loans-for-real-estate-investors-2026-how-to-finance-rental-properties-without-tax-returns-or-income-verification.html",
+    "slug": "dscr-loans-for-real-estate-investors-2026-how-to-finance-rental-properties-without-tax-returns-or-income-verification",
+    "meta_description": "Finance rental properties in 2026 with DSCR loans. Learn how investors qualify based on property cash flow without tax returns or income verification.",
+    "title": "DSCR Loans for Real Estate Investors (2026): How to Finance Rental Properties Without Tax Returns or Income Verification"
   }
 ]
