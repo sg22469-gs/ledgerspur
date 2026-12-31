@@ -3108,7 +3108,7 @@
     "target_keyword": "best student loan refinance lenders 2026",
     "intent": "Commercial",
     "affiliate_focus": "SoFi, Earnest, Laurel Road, Splash Financial, ELFI",
-    "status": "pending",
+    "status": "published",
     "projected_rpm": "$145",
     "mock_score": 88,
     "mock_verdict": "APPROVED",
@@ -3118,7 +3118,12 @@
       "audit_timestamp": "2026-12-15T10:42:47.504950"
     },
     "mocked_at": "2026-12-15T10:42:47.504950",
-    "eligible_at": "2026-12-17T10:42:47.504950"
+    "eligible_at": "2026-12-17T10:42:47.504950",
+    "published_at": "2026-12-31T20:29:29.825443",
+    "url": "https://ledgerspur.com/posts/best-student-loan-refinance-lenders-of-2026-top-options-to-lower-your-interest-rate-and-monthly-payment.html",
+    "slug": "best-student-loan-refinance-lenders-of-2026-top-options-to-lower-your-interest-rate-and-monthly-payment",
+    "meta_description": "Explore the best student loan refinance lenders of 2026. Compare top US options to lower your interest rate, cut monthly payments, and save big today.",
+    "title": "best student loan refinance lenders of 2026: top options to lower your interest rate and monthly payment"
   },
   {
     "id": 118,
@@ -3815,5 +3820,29 @@
     },
     "mocked_at": "2026-12-31T03:31:15.786081",
     "eligible_at": "2027-01-02T03:31:15.786081"
+  },
+  {
+    "id": 147,
+    "topic": "How to Build a CD Ladder in 2026: Lock In Peak APYs Before Fed Rate Cuts",
+    "category": "Banking",
+    "tags": [
+      "Finance",
+      "High-Yield",
+      "US Money"
+    ],
+    "target_keyword": "how to build a cd ladder 2026",
+    "intent": "Commercial / Transactional",
+    "affiliate_focus": "High-Yield Certificate of Deposit (CD) Accounts & Online Bank Platforms (Raisin, Marcus by Goldman Sachs, Discover Bank, CIT Bank)",
+    "status": "pending",
+    "projected_rpm": "$78.50",
+    "mock_score": 88,
+    "mock_verdict": "APPROVED",
+    "mock_simulation": {
+      "commercial_intent": "9/10",
+      "affiliate_readiness": "High Conversion Match",
+      "audit_timestamp": "2026-12-31T20:29:29.833786"
+    },
+    "mocked_at": "2026-12-31T20:29:29.833786",
+    "eligible_at": "2027-01-02T20:29:29.833786"
   }
 ]
